@@ -1,6 +1,6 @@
 # MURTAZA ENGINEERING & TECHNOLOGY LABS
 
-**المبرمج مرتضى / Programmer Mortada** · Developer: MURTAZA
+**المطور مرتضى / Developer Mortada** · Developer: MURTAZA
 
 منصة موحدة لعشرة مختبرات هندسية جامعية تفاعلية تُبنى وتُنشَر واحداً بعد واحد حسب جدول معتمد، مع لوحة تحكم محسوبة فعلياً من بيانات المختبرات، بحث وفلترة وفرز فوري، تفاصيل ومعادلات وحدود نموذج لكل مختبر، تصدير CSV/JSON، ومساعد صابونة AI داخل المنصة.
 
@@ -56,6 +56,6 @@ No fake data and no decorative numbers: every indicator is computed from the lab
 
 ## الاعتماد والتواصل / Credit & contact
 
-- **المبرمج مرتضى / Programmer Mortada** — Developer: MURTAZA
+- **المطور مرتضى / Developer Mortada** — Developer: MURTAZA
 - Instagram: [@hd34](https://instagram.com/hd34)
 - Phone: [+17633422732](tel:+17633422732) · [+447576061496](tel:+447576061496)
