@@ -286,7 +286,7 @@ footer a{display:inline-block;padding:6px 4px}
 "use strict";
 /* ===== Single source of truth: the ten labs (order = build schedule, Baghdad time) ===== */
 const LABS=[
-{id:"lab02",code:"LAB 02",order:1,field:"space",status:"scheduled",repo:"lab-gnss-precision",
+{id:"lab02",code:"LAB 02",order:1,field:"space",status:"live",repo:"lab-gnss-precision",url:"https://murtaza-omr.github.io/lab-gnss-precision/",
  when:"2026-12-23T16:00:00+03:00",
  ar:"مختبر أبحاث دقة GNSS",en:"GNSS Precision Research Lab",
  dAr:"GPS وGLONASS وGalileo وBeiDou: قاعدة ومتنقّل (Base/Rover)، RTK ثابت/عائم، PPK تعليمي، SPP، مؤشرات DOP، تعدد المسارات والأخطاء الجوية ومحلّل NMEA.",
@@ -422,7 +422,7 @@ const I18N={
 ar:{tagline:"منصة موحدة لعشرة مختبرات هندسية جامعية تفاعلية",credit:"المطور مرتضى / Developer Mortada",
  dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات العشرة المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
  nextLab:"المختبر التالي حسب الجدول (توقيت بغداد)",statusChart:"توزيع الحالة (المعروض حالياً)",fieldChart:"التوزيع حسب المجال (المعروض حالياً)",
- eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات العشرة",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء) والمواعيد المعتمدة. كلها «مجدولة» بصدق الآن — لا رابط حي يُقدَّم كمنشور قبل نشره فعلاً. اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج.",
+ eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات العشرة",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء) والمواعيد المعتمدة. المنشور حياً يحمل رابطه الحقيقي، والمجدول بلا رابط حتى يُنشر فعلاً. اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج.",
  searchLbl:"بحث فوري",fieldLbl:"المجال",statusLbl:"الحالة",sortLbl:"الفرز",
  archTitle:"معمارية المنصة",tlTitle:"الخط الزمني للمراحل",methTitle:"المنهجية والصدق العلمي",
  contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — تُحدَّث حالة كل مختبر هنا عند نشره فعلياً.",
@@ -448,7 +448,7 @@ ar:{tagline:"منصة موحدة لعشرة مختبرات هندسية جامع
 en:{tagline:"Unified platform for ten interactive university engineering labs",credit:"Developer Mortada / المطور مرتضى",
  dashTitle:"Platform Dashboard",dashLead:"Every number here is computed live from the ten labs' data embedded in this page — no decorative figures. Try search and filters below and the dashboard updates instantly.",
  nextLab:"Next lab by schedule (Baghdad time)",statusChart:"Status distribution (currently shown)",fieldChart:"Distribution by field (currently shown)",
- eventLog:"Real event log from your session",labsTitle:"The Ten Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order) and times. All are honestly “scheduled” right now — no dead link is presented as published before it truly is. Tap any card for details, equations and model limits.",
+ eventLog:"Real event log from your session",labsTitle:"The Ten Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order) and times. Live labs carry their real link; scheduled labs have no link until truly published. Tap any card for details, equations and model limits.",
  searchLbl:"Live search",fieldLbl:"Field",statusLbl:"Status",sortLbl:"Sort",
  archTitle:"Platform Architecture",tlTitle:"Phase Timeline",methTitle:"Methodology & Scientific Honesty",
  contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — each lab's status here updates when it is actually published.",
