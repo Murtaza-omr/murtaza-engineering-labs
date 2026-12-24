@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MURTAZA ENGINEERING &amp; TECHNOLOGY LABS — منصة المختبرات الهندسية</title>
-<meta name="description" content="Unified platform for ten interactive university engineering labs by Developer Mortada. منصة موحدة لعشرة مختبرات هندسية جامعية تفاعلية — المطور مرتضى.">
+<meta name="description" content="Unified platform for eleven interactive university engineering labs by Developer Mortada. منصة موحدة لأحد عشر مختبراً هندسية جامعية تفاعلية — المطور مرتضى.">
 <style>
 :root{
   --bg:#060b18;--bg2:#0a1226;--panel:rgba(16,26,48,.72);--panel2:rgba(22,36,64,.55);
@@ -284,7 +284,7 @@ svg.ico,h2 .ic{filter:drop-shadow(0 0 8px rgba(56,189,248,.8))}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MURTAZA ENGINEERING & TECHNOLOGY LABS">
 <meta property="og:title" content="MURTAZA ENGINEERING & TECHNOLOGY LABS — منصة المختبرات الهندسية">
-<meta property="og:description" content="Unified platform for ten interactive university engineering labs by Developer Mortada. منصة موحدة لعشرة مختبرات هندسية جامعية تفاعلية — المطور مرتضى.">
+<meta property="og:description" content="Unified platform for eleven interactive university engineering labs by Developer Mortada. منصة موحدة لأحد عشر مختبراً هندسية جامعية تفاعلية — المطور مرتضى.">
 <meta property="og:url" content="https://murtaza-omr.github.io/murtaza-engineering-labs/">
 <meta property="og:locale" content="ar_IQ">
 <meta property="og:locale:alternate" content="en_US">
@@ -292,7 +292,7 @@ svg.ico,h2 .ic{filter:drop-shadow(0 0 8px rgba(56,189,248,.8))}
 <meta name="twitter:site" content="@Mutraza_ai">
 <meta name="twitter:creator" content="@Mutraza_ai">
 <meta name="twitter:title" content="MURTAZA ENGINEERING & TECHNOLOGY LABS">
-<meta name="twitter:description" content="Unified platform for ten interactive university engineering labs by Developer Mortada. منصة موحدة لعشرة مختبرات هندسية جامعية تفاعلية — المطور مرتضى.">
+<meta name="twitter:description" content="Unified platform for eleven interactive university engineering labs by Developer Mortada. منصة موحدة لأحد عشر مختبراً هندسية جامعية تفاعلية — المطور مرتضى.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://murtaza-omr.github.io/murtaza-engineering-labs/#website", "name": "MURTAZA ENGINEERING & TECHNOLOGY LABS", "url": "https://murtaza-omr.github.io/murtaza-engineering-labs/", "inLanguage": ["ar", "en"], "publisher": {"@id": "https://murtaza-omr.github.io/murtaza-engineering-labs/#org"}}, {"@type": "Organization", "@id": "https://murtaza-omr.github.io/murtaza-engineering-labs/#org", "name": "MURTAZA ENGINEERING & TECHNOLOGY LABS", "url": "https://murtaza-omr.github.io/murtaza-engineering-labs/", "founder": {"@id": "https://murtaza-omr.github.io/#murtaza"}}, {"@type": "Person", "@id": "https://murtaza-omr.github.io/#murtaza", "name": "MURTAZA", "alternateName": ["Mortada", "المطور مرتضى / Developer Mortada"], "jobTitle": "Software Developer", "url": "https://murtaza-omr.github.io/", "sameAs": ["https://github.com/Murtaza-omr", "https://x.com/Mutraza_ai", "https://instagram.com/hd34", "https://www.youtube.com/@MortadaDailyProjects", "https://t.me/mr_8200"]}]}</script>
 </head>
 <body>
@@ -531,7 +531,18 @@ const LABS=[
  xEn:["Interactive educational wind tunnel","Angle-of-attack sweep to stall","Export curves to CSV"],
  eq:["Re = ρ · v · ℓ / μ   (ℓ = characteristic length)","L′ = ½ · ρ · v² · c · c_l ,  D′ = ½ · ρ · v² · c · c_d   (2D section, per unit span)"],
  lAr:"نموذج مبسّط موسوم صراحة: ليس CFD ولا قياسات نفق هواء حقيقية، ولا يُستخدم لتصميم طائرة فعلية.",
- lEn:"Explicitly labelled simplified model: not CFD, not real wind-tunnel measurements, never for designing a real aircraft."}
+ lEn:"Explicitly labelled simplified model: not CFD, not real wind-tunnel measurements, never for designing a real aircraft."},{id:"lab11",code:"LAB 11",order:11,field:"structural",status:"live",repo:"lab-structural-fea",url:"https://murtaza-omr.github.io/lab-structural-fea/",
+ when:"2026-12-24T18:00:00+03:00",
+ ar:"مختبر ميكانيكا الإنشاءات والعناصر المحدودة",en:"Structural Mechanics & FEA Lab",
+ dAr:"حلّال عناصر محدودة حقيقي للجمالونات بمصفوفة الجساءة: إزاحات وردود أفعال وقوى شدّ/ضغط وإجهادات وانبعاج أويلر وشكل مشوّه واستيراد CSV.",
+ dEn:"A real finite-element truss solver by the stiffness method: displacements, reactions, tension/compression forces, stress, Euler buckling, deformed shape and CSV import.",
+ gAr:["فهم طريقة مصفوفة الجساءة K·u=F","تمييز الشدّ من الضغط وخطر الانبعاج","قراءة ردود الأفعال ودرجة التحديد"],
+ gEn:["Understand the stiffness method K·u=F","Tell tension from compression and buckling risk","Read reactions and determinacy"],
+ xAr:["أربعة جمالونات أو نموذجك CSV","شكل مشوّه متكيّف وجدول أعضاء","تصدير CSV/JSON"],
+ xEn:["Four trusses or your own CSV model","Auto-fitted deformed shape and member table","CSV/JSON export"],
+ eq:["K·u = F   (stiffness method)","P_cr = π²EI/(KL)²   (Euler, capped at A·fy)"],
+ lAr:"أعضاء ثنائية القوة ومرونة خطية وإزاحات صغيرة وحمل ساكن؛ عوامل الأمان تعليمية وليست تصميماً معتمداً.",
+ lEn:"Two-force members, linear elasticity, small displacements, static loads; safety factors are educational, not a certified design."}
 ];
 const FIELDS={
  space:{ar:"ملاحة وفضاء",en:"Navigation & Space"},
@@ -542,16 +553,17 @@ const FIELDS={
  robotics:{ar:"روبوتات",en:"Robotics"},
  signal:{ar:"معالجة إشارات",en:"Signal Processing"},
  electronics:{ar:"إلكترونيات",en:"Electronics"},
- vision:{ar:"رؤية حاسوبية",en:"Computer Vision"}
+ vision:{ar:"رؤية حاسوبية",en:"Computer Vision"},
+ structural:{ar:"ميكانيكا إنشاءات",en:"Structural Mechanics"}
 };
 const I18N={
-ar:{tagline:"منصة موحدة لعشرة مختبرات هندسية جامعية تفاعلية",credit:"المطور مرتضى / Developer Mortada",
- dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات العشرة المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
+ar:{tagline:"منصة موحدة لأحد عشر مختبراً هندسية جامعية تفاعلية",credit:"المطور مرتضى / Developer Mortada",
+ dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات الأحد عشر المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
  nextLab:"حالة الجدول (توقيت بغداد)",statusChart:"توزيع الحالة (المعروض حالياً)",fieldChart:"التوزيع حسب المجال (المعروض حالياً)",
- eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات العشرة",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة كلها ومنشورة حياً (10/10) مع الدمج والتوثيق النهائي. اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
+ eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات الأحد عشر",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة الأولى مع الدمج والتوثيق، ثم أُضيف LAB 11 — الكل منشور حياً (11/11). اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
  searchLbl:"بحث فوري",fieldLbl:"المجال",statusLbl:"الحالة",sortLbl:"الفرز",
  archTitle:"معمارية المنصة",tlTitle:"الخط الزمني للمراحل",methTitle:"المنهجية والصدق العلمي",
- contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — اكتملت المختبرات العشرة ومنشورة حياً مع الدمج والتوثيق النهائي (2026-12-24).",
+ contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — أحد عشر مختبراً منشوراً حياً (11/11) مع الدمج والتوثيق النهائي (2026-12-24).",
  sabName:"صابونة AI",
  kTotal:"مختبرات في المنصة",kLive:"منشورة حياً الآن",kSched:"مجدولة",kDone:"نسبة اكتمال المختبرات",
  kShown:"معروضة بعد الفلترة",kFields:"مجالات هندسية",
@@ -562,7 +574,7 @@ ar:{tagline:"منصة موحدة لعشرة مختبرات هندسية جامع
  repoLbl:"المستودع",repoOff:"لم يُنشر بعد — الاسم مخطط فقط",openLive:"افتح المختبر الحي ↗",
  details:"اضغط للتفاصيل والمعادلات وحدود النموذج",
  empty:"لا نتائج مطابقة لبحثك/فلترتك الحالية. جرّب مسح البحث أو اختيار «كل المجالات/كل الحالات» — هذه حالة فارغة صادقة، لا بيانات مخفية.",
- expCsv:"تصدير CSV (المعروض)",expJson:"تصدير JSON (المعروض)",copySum:"نسخ ملخص المختبرات العشرة",
+ expCsv:"تصدير CSV (المعروض)",expJson:"تصدير JSON (المعروض)",copySum:"نسخ ملخص المختبرات",
  expNote:"التصدير يشمل المختبرات المعروضة حالياً بعد البحث/الفلترة فقط.",
  copied:"نُسخ الملخص إلى الحافظة ✓",copyFail:"تعذّر النسخ التلقائي في هذا المتصفح.",
  goals:"أهداف التعلم",experiments:"تجارب تفاعلية",equations:"معادلات ومفاهيم أساسية",limits:"حدود النموذج والصدق",
@@ -570,14 +582,14 @@ ar:{tagline:"منصة موحدة لعشرة مختبرات هندسية جامع
  overdue:"حان موعده ولم يُعلن منشوراً بعد",inLabel:"بعد",passedAll:"اكتملت مواعيد الجدول كلها — راجع حالات المختبرات أعلاه.",
  evOpen:"فُتحت المنصة وحُسبت اللوحة من بيانات المختبرات",evLang:"بُدّلت اللغة إلى العربية",
  evSearch:"بحث",evFilter:"فلترة/فرز",evExport:"تصدير",evDetail:"فتح تفاصيل",evCopy:"نسخ ملخص",evSab:"فتح صابونة AI",
- results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"اكتملت المنصة: 10/10 مختبرات حية + دمج وتوثيق نهائي 🎉",heroCap:"10 مختبرات جامعية · شبكة واحدة · اكتملت 10/10 ✅",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
-en:{tagline:"Unified platform for ten interactive university engineering labs",credit:"Developer Mortada / المطور مرتضى",
- dashTitle:"Platform Dashboard",dashLead:"Every number here is computed live from the ten labs' data embedded in this page — no decorative figures. Try search and filters below and the dashboard updates instantly.",
+ results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"المنصة حية: 11/11 مختبراً + دمج وتوثيق نهائي 🎉",heroCap:"11 مختبراً جامعياً · شبكة واحدة · الكل حي 11/11 ✅",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
+en:{tagline:"Unified platform for eleven interactive university engineering labs",credit:"Developer Mortada / المطور مرتضى",
+ dashTitle:"Platform Dashboard",dashLead:"Every number here is computed live from the eleven labs' data embedded in this page — no decorative figures. Try search and filters below and the dashboard updates instantly.",
  nextLab:"Schedule status (Baghdad time)",statusChart:"Status distribution (currently shown)",fieldChart:"Distribution by field (currently shown)",
- eventLog:"Real event log from your session",labsTitle:"The Ten Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order). All ten labs are complete and live (10/10) with final integration & documentation. Tap any card for details, equations, model limits and the live lab.",
+ eventLog:"Real event log from your session",labsTitle:"The Eleven Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order). The first ten labs completed with final integration & documentation, then LAB 11 was added — all live (11/11). Tap any card for details, equations, model limits and the live lab.",
  searchLbl:"Live search",fieldLbl:"Field",statusLbl:"Status",sortLbl:"Sort",
  archTitle:"Platform Architecture",tlTitle:"Phase Timeline",methTitle:"Methodology & Scientific Honesty",
- contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — all ten labs complete and live with final integration & documentation (2026-12-24).",
+ contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — eleven labs live (11/11) with final integration & documentation (2026-12-24).",
  sabName:"Sabouna AI",
  kTotal:"Labs on the platform",kLive:"Live published now",kSched:"Scheduled",kDone:"Lab completion",
  kShown:"Shown after filtering",kFields:"Engineering fields",
@@ -596,15 +608,15 @@ en:{tagline:"Unified platform for ten interactive university engineering labs",c
  overdue:"its time has arrived and it is not announced published yet",inLabel:"in",passedAll:"All scheduled times have passed — check lab statuses above.",
  evOpen:"Platform opened; dashboard computed from lab data",evLang:"Language switched to English",
  evSearch:"Search",evFilter:"Filter/sort",evExport:"Export",evDetail:"Opened details",evCopy:"Copied summary",evSab:"Opened Sabouna AI",
- results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"Platform complete: 10/10 labs live + final integration & documentation 🎉",heroCap:"10 UNIVERSITY LABS · ONE NETWORK · COMPLETE 10/10 ✅",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
+ results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"Platform live: 11/11 labs + final integration & documentation 🎉",heroCap:"11 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 11/11 ✅",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
 };
 const ARCH=[
-{arT:"منصة واحدة، عشرة مختبرات",enT:"One platform, ten labs",
- ar:"هذه الصفحة هي البوابة الموحدة: كل مختبر له مستودعه الخاص ورابطه الحي، والمختبرات العشرة كلها منشورة حياً الآن ومرتبطة من هنا.",
- en:"This page is the unified gateway: each lab has its own repository and live link, and all ten labs are now live and linked from here."},
+{arT:"منصة واحدة، أحد عشر مختبراً",enT:"One platform, eleven labs",
+ ar:"هذه الصفحة هي البوابة الموحدة: كل مختبر له مستودعه الخاص ورابطه الحي، والمختبرات الأحد عشر كلها منشورة حياً الآن ومرتبطة من هنا.",
+ en:"This page is the unified gateway: each lab has its own repository and live link, and all eleven labs are now live and linked from here."},
 {arT:"صابونة AI في كل مختبر",enT:"Sabouna AI in every lab",
- ar:"مساعد صابونة AI حاضر هنا وداخل كل مختبر من المختبرات العشرة: يجيب محلياً من بيانات المختبر الحية، والأسئلة العامة عبر خدمة صابونة — بلا أي حقل مفتاح من المستخدم.",
- en:"Sabouna AI is present here and inside every one of the ten labs: local answers from the lab's live data, general questions via the Sabouna service — never asking the user for a key."},
+ ar:"مساعد صابونة AI حاضر هنا وداخل كل مختبر من المختبرات الأحد عشر: يجيب محلياً من بيانات المختبر الحية، والأسئلة العامة عبر خدمة صابونة — بلا أي حقل مفتاح من المستخدم.",
+ en:"Sabouna AI is present here and inside every one of the eleven labs: local answers from the lab's live data, general questions via the Sabouna service — never asking the user for a key."},
 {arT:"بيانات قابلة للتصدير",enT:"Exportable data",
  ar:"كل مختبر يصدّر نتائجه CSV/JSON من حساباته الفعلية، وهذه المنصة تصدّر حالة المختبرات المعروضة CSV/JSON وملخصاً قابلاً للنسخ.",
  en:"Every lab exports its results as CSV/JSON from its actual computations; this platform exports the shown labs' status as CSV/JSON plus a copyable summary."},
@@ -613,8 +625,8 @@ const ARCH=[
  en:"One dark scientific theme, Arabic/English bilingual, computed dashboards, and documented equations, model limits and scientific references for every lab, credited to Developer Mortada."}];
 const METH=[
 {arT:"لا بيانات وهمية",enT:"No fake data",
- ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: المختبرات العشرة كلها منشورة حياً بروابط حقيقية (10/10).",
- en:"Every indicator is computed from real data in the page. Statuses are honest: all ten labs are live with real links (10/10)."},
+ ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: المختبرات الأحد عشر كلها منشورة حياً بروابط حقيقية (11/11).",
+ en:"Every indicator is computed from real data in the page. Statuses are honest: all eleven labs are live with real links (11/11)."},
 {arT:"عيّنات ونماذج موسومة",enT:"Labelled samples & models",
  ar:"أي بيانات اصطناعية للتدريب أو نموذج مبسّط (محاكاة طيران، ديناميكا هوائية ليست CFD، ميدان سيبراني دفاعي معزول) يُوسم صراحة داخل مختبره مع حدوده.",
  en:"Any synthetic training data or simplified model (flight simulation, aerodynamics that is not CFD, isolated defensive cyber range) is explicitly labelled inside its lab with its limits."},
@@ -624,7 +636,8 @@ const METH=[
 const TIMELINE=[
 {when:"2026-12-23 14:00",ar:"المرحلة 1 (Phase 1) — هذه المنصة الموحدة: لوحة ومعمارية وبطاقات المختبرات العشرة بحالتها الحقيقية",en:"Phase 1 — this unified platform: dashboard, architecture and the ten lab cards with honest status"},
 ...LABS.map(l=>({when:l.when.slice(0,10)+" "+l.when.slice(11,16),lab:l})),
-{when:"2026-12-24 16:00",ar:"✅ الدمج والتوثيق النهائي (اكتمل) — المنصة تربط المختبرات العشرة كلها مع README وترخيص MIT ومراجع علمية وتحقق حي شامل",en:"✅ Final integration & documentation (complete) — platform links all ten labs with README, MIT licence, scientific references and full live verification"}];
+{when:"2026-12-24 16:00",ar:"✅ الدمج والتوثيق النهائي (اكتمل) — المنصة تربط المختبرات العشرة كلها مع README وترخيص MIT ومراجع علمية وتحقق حي شامل",en:"✅ Final integration & documentation (complete) — platform links all ten labs with README, MIT licence, scientific references and full live verification"},
+{when:"2026-12-24 18:00",ar:"🏗️ LAB 11 ميكانيكا الإنشاءات والعناصر المحدودة — حلّال جمالونات FEA حي",en:"🏗️ LAB 11 Structural Mechanics & FEA — live truss FEA solver"}];
 </script>
 <script>
 "use strict";
@@ -906,11 +919,11 @@ function localAnswer(q,L){
   return L==="ar"?"صنعني وطوّرني المطور مرتضى (Developer: MURTAZA)، وأنا صابونة AI مساعدته داخل منصاته ومشاريعه."
                  :"I was made and developed by Developer Mortada (Developer: MURTAZA); I'm Sabouna AI, his assistant inside his platforms and projects.";
  if(has("صباح الخير","مساء الخير","مرحبا","هلا","سلام","hello","hey")||/^(hi|hii+)[!. ]*$/.test(s.trim()))
-  return L==="ar"?"هلا بيك! أنا صابونة AI. اسألني عن المختبرات العشرة ومواعيدها وحالتها، أو أي سؤال عام."
-                 :"Hello! I'm Sabouna AI. Ask me about the ten labs, their times and status, or any general question.";
+  return L==="ar"?"هلا بيك! أنا صابونة AI. اسألني عن المختبرات الأحد عشر ومواعيدها وحالتها، أو أي سؤال عام."
+                 :"Hello! I'm Sabouna AI. Ask me about the eleven labs, their times and status, or any general question.";
  if(has("الدمج","دمج وتوثيق","التوثيق النهائي","اكتملت المنصة","اكتمل الدمج","integration","final documentation","is it complete","platform complete"))
   return L==="ar"
-   ?`نعم، اكتمل كل شيء ✅ المختبرات العشرة منشورة حياً (${live}/${LABS.length}، 100%)، والدمج والتوثيق النهائي اكتمل في 2026-12-24 16:00 بتوقيت بغداد: المنصة تربط المختبرات العشرة، وكل مستودع فيه README وترخيص MIT وCONTRIBUTING وCODE_OF_CONDUCT وCITATION.cff ومراجع علمية.`
+   ?`نعم، اكتمل كل شيء ✅ المختبرات منشورة حياً (${live}/${LABS.length}، 100%)، والدمج والتوثيق النهائي اكتمل في 2026-12-24 16:00 بتوقيت بغداد: المنصة تربط المختبرات كلها، وكل مستودع فيه README وترخيص MIT وCONTRIBUTING وCODE_OF_CONDUCT وCITATION.cff ومراجع علمية.`
    :`Yes, everything is complete ✅ All ten labs are live (${live}/${LABS.length}, 100%), and final integration & documentation completed on 2026-12-24 16:00 Baghdad time: the platform links all ten labs, and every repository has a README, MIT licence, CONTRIBUTING, CODE_OF_CONDUCT, CITATION.cff and scientific references.`;
  if(has("جدول","مواعيد","خط زمني","schedule","timeline","متى تبدا المختبرات","when do the labs"))
   return (L==="ar"?"الجدول (بغداد): ":"Schedule (Baghdad): ")+
