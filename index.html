@@ -564,9 +564,21 @@ const LABS=[
  xEn:["CSV pipe import ranked by head loss","Head-loss and Moody-style charts","CSV/JSON export"],
  eq:["h_f = f(L/D)V²/(2g)   ·   Re = ρVD/μ","Q = (1/n)AR^(2/3)S^(1/2)   ·   Fr = V/√(gD_h)"],
  lAr:"جريان مستقر غير قابل للانضغاط ومتطور؛ كولبروك للمضطرب فقط والانتقالي تقدير موسوم، ومانينغ تجريبي — ليس تصميماً معتمداً.",
- lEn:"Steady, incompressible, fully developed flow; Colebrook is turbulent-only, transitional is a labelled estimate, Manning is empirical — not a certified design."}
+ lEn:"Steady, incompressible, fully developed flow; Colebrook is turbulent-only, transitional is a labelled estimate, Manning is empirical — not a certified design."},{id:"lab14",code:"LAB 14",order:14,field:"electrical",status:"live",repo:"lab-power-systems",url:"https://murtaza-omr.github.io/lab-power-systems/",
+ when:"2026-12-25T00:00:00+03:00",
+ ar:"مختبر أنظمة القدرة والآلات الكهربائية",en:"Power Systems & Electrical Machines Lab",
+ dAr:"حمل ثلاثي الطور Y/Δ وتصحيح معامل قدرة، محوّل بتنظيم طوري وكفاءة، محرك حثي بعزم-انزلاق كلوس، خط نقل R-X وتيار قصر قضبان.",
+ dEn:"Three-phase Y/Δ load with power-factor correction, transformer phasor regulation and efficiency, induction-motor Kloss torque-slip, R-X line and bus fault current.",
+ gAr:["حساب تيار الحمل والمكثف اللازم لتصحيح pf","تنظيم جهد المحوّل وكفاءته القصوى","عزم المحرك الحثي وقدرة الفجوة الهوائية"],
+ gEn:["Compute load current and correction capacitance","Transformer regulation and maximum efficiency","Induction-motor torque and air-gap power"],
+ xAr:["استيراد نقاط تشغيل CSV وترتيبها بالتيار","مخطط طوري دوّار ومنحنى عزم-انزلاق","تصدير CSV/JSON"],
+ xEn:["CSV operating points ranked by current","Rotating phasor and torque-slip charts","CSV/JSON export"],
+ eq:["P = √3·V_LL·I_L·cosφ   ·   Q_c = P(tanθ₁ − tanθ₂)","T/T_max = 2/(s/s_max + s_max/s)   ·   P_ag = T_e·ω_s"],
+ lAr:"حمل متوازن جيبي وخط R-X بلا سعة ونموذج كلوس تقريبي للمحرك وجمع مقادير لتيار القصر — تعليمي، ليس تصميم حماية معتمداً.",
+ lEn:"Balanced sinusoidal load, R-X line without shunt capacitance, Kloss motor approximation and magnitude-sum fault current — educational, not a certified protection design."}
 ];
 const FIELDS={
+ electrical:{ar:"هندسة كهربائية وقدرة",en:"Electrical & Power Engineering"},
  space:{ar:"ملاحة وفضاء",en:"Navigation & Space"},
  aerospace:{ar:"هندسة طيران وفضاء",en:"Aerospace"},
  cyber:{ar:"أمن سيبراني دفاعي",en:"Defensive Cybersecurity"},
@@ -581,12 +593,12 @@ const FIELDS={
 };
 const I18N={
 ar:{tagline:"منصة موحدة لثلاثة عشر مختبراً هندسية جامعية تفاعلية",credit:"المطور مرتضى / Developer Mortada",
- dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات الثلاثة عشر المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
+ dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات الأربعة عشر المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
  nextLab:"حالة الجدول (توقيت بغداد)",statusChart:"توزيع الحالة (المعروض حالياً)",fieldChart:"التوزيع حسب المجال (المعروض حالياً)",
- eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات الثلاثة عشر",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة الأولى مع الدمج والتوثيق، ثم أُضيف LAB 11 وLAB 12 وLAB 13 — الكل منشور حياً (13/13). اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
+ eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات الأربعة عشر",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة الأولى مع الدمج والتوثيق، ثم أُضيف LAB 11 وLAB 12 وLAB 13 وLAB 14 — الكل منشور حياً (14/14). اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
  searchLbl:"بحث فوري",fieldLbl:"المجال",statusLbl:"الحالة",sortLbl:"الفرز",
  archTitle:"معمارية المنصة",tlTitle:"الخط الزمني للمراحل",methTitle:"المنهجية والصدق العلمي",
- contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — ثلاثة عشر مختبراً منشوراً حياً (13/13) مع الدمج والتوثيق النهائي (2026-12-24).",
+ contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — أربعة عشر مختبراً منشوراً حياً (14/14) مع الدمج والتوثيق النهائي (2026-12-24).",
  sabName:"صابونة AI",
  kTotal:"مختبرات في المنصة",kLive:"منشورة حياً الآن",kSched:"مجدولة",kDone:"نسبة اكتمال المختبرات",
  kShown:"معروضة بعد الفلترة",kFields:"مجالات هندسية",
@@ -605,14 +617,14 @@ ar:{tagline:"منصة موحدة لثلاثة عشر مختبراً هندسية
  overdue:"حان موعده ولم يُعلن منشوراً بعد",inLabel:"بعد",passedAll:"اكتملت مواعيد الجدول كلها — راجع حالات المختبرات أعلاه.",
  evOpen:"فُتحت المنصة وحُسبت اللوحة من بيانات المختبرات",evLang:"بُدّلت اللغة إلى العربية",
  evSearch:"بحث",evFilter:"فلترة/فرز",evExport:"تصدير",evDetail:"فتح تفاصيل",evCopy:"نسخ ملخص",evSab:"فتح صابونة AI",
- results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"المنصة حية: 13/13 مختبراً + دمج وتوثيق نهائي 🎉",heroCap:"13 مختبراً جامعياً · شبكة واحدة · الكل حي 13/13 ✅",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
+ results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"المنصة حية: 14/14 مختبراً + دمج وتوثيق نهائي 🎉",heroCap:"14 مختبراً جامعياً · شبكة واحدة · الكل حي 14/14 ✅",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
 en:{tagline:"Unified platform for eleven interactive university engineering labs",credit:"Developer Mortada / المطور مرتضى",
  dashTitle:"Platform Dashboard",dashLead:"Every number here is computed live from the thirteen labs' data embedded in this page — no decorative figures. Try search and filters below and the dashboard updates instantly.",
  nextLab:"Schedule status (Baghdad time)",statusChart:"Status distribution (currently shown)",fieldChart:"Distribution by field (currently shown)",
- eventLog:"Real event log from your session",labsTitle:"The Thirteen Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order). The first ten labs completed with final integration & documentation, then LAB 11, LAB 12 and LAB 13 were added — all live (13/13). Tap any card for details, equations, model limits and the live lab.",
+ eventLog:"Real event log from your session",labsTitle:"The Fourteen Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order). The first ten labs completed with final integration & documentation, then LAB 11, LAB 12, LAB 13 and LAB 14 were added — all live (14/14). Tap any card for details, equations, model limits and the live lab.",
  searchLbl:"Live search",fieldLbl:"Field",statusLbl:"Status",sortLbl:"Sort",
  archTitle:"Platform Architecture",tlTitle:"Phase Timeline",methTitle:"Methodology & Scientific Honesty",
- contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — thirteen labs live (13/13) with final integration & documentation (2026-12-24).",
+ contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — fourteen labs live (14/14) with final integration & documentation (2026-12-24).",
  sabName:"Sabouna AI",
  kTotal:"Labs on the platform",kLive:"Live published now",kSched:"Scheduled",kDone:"Lab completion",
  kShown:"Shown after filtering",kFields:"Engineering fields",
@@ -631,14 +643,14 @@ en:{tagline:"Unified platform for eleven interactive university engineering labs
  overdue:"its time has arrived and it is not announced published yet",inLabel:"in",passedAll:"All scheduled times have passed — check lab statuses above.",
  evOpen:"Platform opened; dashboard computed from lab data",evLang:"Language switched to English",
  evSearch:"Search",evFilter:"Filter/sort",evExport:"Export",evDetail:"Opened details",evCopy:"Copied summary",evSab:"Opened Sabouna AI",
- results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"Platform live: 13/13 labs + final integration & documentation 🎉",heroCap:"13 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 13/13 ✅",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
+ results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"Platform live: 14/14 labs + final integration & documentation 🎉",heroCap:"14 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 14/14 ✅",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
 };
 const ARCH=[
 {arT:"منصة واحدة، ثلاثة عشر مختبراً",enT:"One platform, thirteen labs",
- ar:"هذه الصفحة هي البوابة الموحدة: كل مختبر له مستودعه الخاص ورابطه الحي، والمختبرات الثلاثة عشر كلها منشورة حياً الآن ومرتبطة من هنا.",
+ ar:"هذه الصفحة هي البوابة الموحدة: كل مختبر له مستودعه الخاص ورابطه الحي، والمختبرات الأربعة عشر كلها منشورة حياً الآن ومرتبطة من هنا.",
  en:"This page is the unified gateway: each lab has its own repository and live link, and all thirteen labs are now live and linked from here."},
 {arT:"صابونة AI في كل مختبر",enT:"Sabouna AI in every lab",
- ar:"مساعد صابونة AI حاضر هنا وداخل كل مختبر من المختبرات الثلاثة عشر: يجيب محلياً من بيانات المختبر الحية، والأسئلة العامة عبر خدمة صابونة — بلا أي حقل مفتاح من المستخدم.",
+ ar:"مساعد صابونة AI حاضر هنا وداخل كل مختبر من المختبرات الأربعة عشر: يجيب محلياً من بيانات المختبر الحية، والأسئلة العامة عبر خدمة صابونة — بلا أي حقل مفتاح من المستخدم.",
  en:"Sabouna AI is present here and inside every one of the thirteen labs: local answers from the lab's live data, general questions via the Sabouna service — never asking the user for a key."},
 {arT:"بيانات قابلة للتصدير",enT:"Exportable data",
  ar:"كل مختبر يصدّر نتائجه CSV/JSON من حساباته الفعلية، وهذه المنصة تصدّر حالة المختبرات المعروضة CSV/JSON وملخصاً قابلاً للنسخ.",
@@ -648,8 +660,8 @@ const ARCH=[
  en:"One dark scientific theme, Arabic/English bilingual, computed dashboards, and documented equations, model limits and scientific references for every lab, credited to Developer Mortada."}];
 const METH=[
 {arT:"لا بيانات وهمية",enT:"No fake data",
- ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: المختبرات الثلاثة عشر كلها منشورة حياً بروابط حقيقية (13/13).",
- en:"Every indicator is computed from real data in the page. Statuses are honest: all thirteen labs are live with real links (13/13)."},
+ ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: المختبرات الأربعة عشر كلها منشورة حياً بروابط حقيقية (14/14).",
+ en:"Every indicator is computed from real data in the page. Statuses are honest: all fourteen labs are live with real links (14/14)."},
 {arT:"عيّنات ونماذج موسومة",enT:"Labelled samples & models",
  ar:"أي بيانات اصطناعية للتدريب أو نموذج مبسّط (محاكاة طيران، ديناميكا هوائية ليست CFD، ميدان سيبراني دفاعي معزول) يُوسم صراحة داخل مختبره مع حدوده.",
  en:"Any synthetic training data or simplified model (flight simulation, aerodynamics that is not CFD, isolated defensive cyber range) is explicitly labelled inside its lab with its limits."},
@@ -942,7 +954,7 @@ function localAnswer(q,L){
   return L==="ar"?"صنعني وطوّرني المطور مرتضى (Developer: MURTAZA)، وأنا صابونة AI مساعدته داخل منصاته ومشاريعه."
                  :"I was made and developed by Developer Mortada (Developer: MURTAZA); I'm Sabouna AI, his assistant inside his platforms and projects.";
  if(has("صباح الخير","مساء الخير","مرحبا","هلا","سلام","hello","hey")||/^(hi|hii+)[!. ]*$/.test(s.trim()))
-  return L==="ar"?"هلا بيك! أنا صابونة AI. اسألني عن المختبرات الثلاثة عشر ومواعيدها وحالتها، أو أي سؤال عام."
+  return L==="ar"?"هلا بيك! أنا صابونة AI. اسألني عن المختبرات الأربعة عشر ومواعيدها وحالتها، أو أي سؤال عام."
                  :"Hello! I'm Sabouna AI. Ask me about the thirteen labs, their times and status, or any general question.";
  if(has("الدمج","دمج وتوثيق","التوثيق النهائي","اكتملت المنصة","اكتمل الدمج","integration","final documentation","is it complete","platform complete"))
   return L==="ar"
