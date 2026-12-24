@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MURTAZA ENGINEERING & TECHNOLOGY LABS — Unified Platform (المنصة الموحدة)"
+abstract: "Unified bilingual platform linking ten interactive university engineering labs by Developer Mortada. Live: https://murtaza-omr.github.io/murtaza-engineering-labs/"
+type: software
+authors:
+  - name: "Mortada"
+    alias: "Developer Mortada / المطور مرتضى"
+version: "1.0.0"
+date-released: "2026-12-24"
+url: "https://murtaza-omr.github.io/murtaza-engineering-labs/"
+repository-code: "https://github.com/Murtaza-omr/murtaza-engineering-labs"
+license: MIT
+keywords:
+  - "MURTAZA ENGINEERING & TECHNOLOGY LABS"
+  - "university lab"
+  - "education"
+  - "bilingual"

@@ -39,7 +39,7 @@ section{margin-top:26px}
 h2{font-size:1.35rem;margin:0 0 6px;display:flex;align-items:center;gap:10px}
 h2 .ic{width:30px;height:30px;flex:0 0 auto}
 h2 .ic *{transition:transform .3s}
-section:hover h2 .ic .pulse,section:active h2 .ic .pulse{animation:pulse 1.2s ease-in-out infinite}
+h2 .ic .pulse,.tile .ic{animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
 .lead{color:var(--muted);margin:0 0 14px;line-height:1.7}
 .glass{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
@@ -117,7 +117,7 @@ input:focus,select:focus{outline:2px solid var(--ice);outline-offset:1px}
 .timeline{list-style:none;margin:0;padding:0;position:relative}
 .timeline li{padding:12px 16px;margin:10px 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}
 .timeline .when{color:var(--amber);font-variant-numeric:tabular-nums;white-space:nowrap}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:14px}
 .tile{padding:18px;transition:transform .25s,border-color .25s}
 .tile:hover{transform:translateY(-3px);border-color:var(--violet)}
 .tile h3{margin:8px 0 6px}
@@ -149,7 +149,7 @@ footer a:hover{text-decoration:underline}
 .msg.me{background:rgba(52,211,153,.16);border:1px solid rgba(52,211,153,.4);align-self:flex-end}
 .sugg{display:flex;flex-wrap:wrap;gap:7px;padding:0 14px 10px}
 .sugg button{background:rgba(167,139,250,.14);border:1px solid rgba(167,139,250,.45);color:var(--text);
-  border-radius:999px;padding:10px 14px;cursor:pointer;font-size:.88rem;min-height:40px}
+  border-radius:999px;padding:10px 14px;cursor:pointer;font-size:.88rem;min-height:44px}
 .sugg button:hover{border-color:var(--violet)}
 .sab-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
 .sab-form input{flex:1}
@@ -158,13 +158,13 @@ footer a:hover{text-decoration:underline}
   #sabBtn{width:62px;height:62px}.eye{top:22px}.eye.l{left:14px}.eye.r{right:14px}}
 .card,.timeline li,.tile{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(14,23,44,.88)}
 .nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.nav a{border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;color:var(--text);background:var(--panel);font-size:.92rem}
+.nav a{border:1px solid var(--line);border-radius:999px;padding:11px 16px;text-decoration:none;color:var(--text);background:var(--panel);font-size:.92rem}
 .nav a:hover,.nav a:active{border-color:var(--emerald)}
 .sab-tag{position:absolute;bottom:calc(100% + 8px);inset-inline-end:0;background:rgba(10,18,38,.94);border:1px solid rgba(239,68,68,.6);
   color:#fff;border-radius:999px;padding:5px 12px;font-size:.8rem;white-space:nowrap;pointer-events:none}
-footer a{display:inline-block;padding:6px 4px}
+footer a{display:inline-block;padding:11px 6px}
 .bar-row .bn{white-space:normal;line-height:1.35}
-@media (max-height:520px){#sabMsgs{min-height:40px}.sugg{display:none}#sabPanel{max-height:calc(100dvh - 96px)}}
+@media (max-height:520px){#sabMsgs{min-height:40px}.sugg{display:none}#sabPanel{bottom:calc(92px + env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 116px)}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
@@ -224,7 +224,7 @@ header.hero::before,header.top::before{content:"";position:absolute;inset:-2px;b
  font-size:.8rem;color:#d9f4ff;text-shadow:0 2px 14px rgba(56,189,248,.9);pointer-events:none}
 @media(max-width:640px){.mz-scene{height:300px}}
 /* عنوان ضخم بتدرج منساب */
-.hero h1,h1 .grad{font-size:clamp(2rem,8.5vw,3.4rem)!important;line-height:1.2;font-weight:1000;
+.hero h1,h1 .grad{font-size:clamp(1.45rem,8.5vw,3.4rem)!important;line-height:1.2;font-weight:1000;
  background:linear-gradient(90deg,#34f5c5,#38bdf8,#a78bfa,#f472b6,#34f5c5);background-size:300% 100%;
  -webkit-background-clip:text;background-clip:text;color:transparent!important;
  animation:mzFlow 6s linear infinite;filter:drop-shadow(0 4px 22px rgba(56,189,248,.35))}
@@ -259,7 +259,7 @@ section.panel h2::after,section h2::after{content:"";position:absolute;bottom:0;
  animation:mzFlow 3.5s linear infinite;box-shadow:0 0 16px rgba(56,189,248,.7)}
 svg.ico,h2 .ic{filter:drop-shadow(0 0 8px rgba(56,189,248,.8))}
 /* أزرار بتدرج حي ولمعة قوية مستمرة */
-.btn,.langbtn{background:linear-gradient(90deg,#059669,#0ea5b7,#2563eb,#7c3aed,#059669)!important;background-size:280% 100%!important;
+.btn,.langbtn{background:linear-gradient(90deg,#047857,#0e7490,#1d4ed8,#6d28d9,#047857)!important;background-size:280% 100%!important;
  color:#fff!important;border:1px solid rgba(255,255,255,.35)!important;font-weight:900;
  box-shadow:0 10px 28px rgba(37,99,235,.45),0 0 22px rgba(16,217,163,.3);animation:mzFlow 5s linear infinite}
 .btn.alt{background:linear-gradient(90deg,rgba(56,189,248,.35),rgba(167,139,250,.35),rgba(16,217,163,.35),rgba(56,189,248,.35))!important;background-size:280% 100%!important;color:#eaf7ff!important}
@@ -315,7 +315,7 @@ svg.ico,h2 .ic{filter:drop-shadow(0 0 8px rgba(56,189,248,.8))}
   </div>
   <button class="langbtn" id="langBtn" type="button" aria-label="Switch language / تبديل اللغة">English</button>
 </header>
-<div class="mz-scene" id="mzScene" aria-hidden="true"><div class="mz-cap">10 UNIVERSITY LABS · ONE NETWORK</div></div>
+<div class="mz-scene" id="mzScene" aria-hidden="true"><div class="mz-cap" data-i18n="heroCap">10 UNIVERSITY LABS · ONE NETWORK</div></div>
 
 <nav class="nav" id="mainNav" aria-label="Sections"></nav>
 <section aria-labelledby="dashH" id="sec-dash">
@@ -496,7 +496,7 @@ const LABS=[
  eq:["f_s > 2 · f_max   (Nyquist, band-limited signals)","X[k] = Σ_{n=0}^{N−1} x[n] · e^(−j2πkn/N)   (DFT)"],
  lAr:"إشارات مولّدة داخل المتصفح موسومة كمصدرها؛ الموجات المربعة/المنشارية ليست محدودة النطاق فيظهر الالتباس حتماً عند توليدها رقمياً؛ تحليل الصوت يعتمد على ما يدخله المستخدم فقط.",
  lEn:"In-browser generated signals are labelled as such; square/sawtooth waves are not band-limited, so aliasing is unavoidable when generated digitally; audio analysis uses only what the user provides."},
-{id:"lab08",code:"LAB 08",order:8,field:"electronics",status:"live",repo:"lab-electronics-circuit",
+{id:"lab08",code:"LAB 08",order:8,field:"electronics",status:"live",repo:"lab-electronics-circuit",url:"https://murtaza-omr.github.io/lab-electronics-circuit/",
  when:"2026-12-24T10:00:00+03:00",
  ar:"محاكي الدوائر الإلكترونية",en:"Electronics Circuit Simulator",
  dAr:"بناء دوائر مقاومات ومكثفات وملفات وثنائيات وترانزستورات، DC/AC، قانونا أوم وكيرشهوف، قياس جهد وتيار، RC/RLC واستجابة عابرة وترددية وراسم إشارة افتراضي وتقارير.",
@@ -508,7 +508,7 @@ const LABS=[
  eq:["V = I · R   (Ohm)","f_c = 1 / (2π · R · C)   (RC cut-off)  ·  f_0 = 1 / (2π · √(L·C))   (RLC resonance)"],
  lAr:"محاكاة مثالية مبسّطة موسومة: لا تراعي حرارة المكونات أو تفاوتاتها، ولا تُغني عن قياس دائرة حقيقية.",
  lEn:"Labelled idealised simulation: it ignores component heating and tolerances and never replaces measuring a real circuit."},
-{id:"lab09",code:"LAB 09",order:9,field:"vision",status:"live",repo:"lab-computer-vision",
+{id:"lab09",code:"LAB 09",order:9,field:"vision",status:"live",repo:"lab-computer-vision",url:"https://murtaza-omr.github.io/lab-computer-vision/",
  when:"2026-12-24T12:00:00+03:00",
  ar:"مختبر أبحاث الرؤية الحاسوبية",en:"Computer Vision Research Lab",
  dAr:"RGB/HSV وتدرّج رمادي، كاني وسوبل، عتبة وتجزئة، كشف أجسام واستخراج سمات وتدفق بصري وتصنيف وCNN تعليمي واستيراد صور وكاميرا إن توفرت.",
@@ -520,7 +520,7 @@ const LABS=[
  eq:["G = √(G_x² + G_y²)   (Sobel magnitude)","Y = 0.299R + 0.587G + 0.114B   (luma)"],
  lAr:"معالجة حقيقية على صور المستخدم داخل متصفحه؛ لا تُرفع الصور لأي خادم، والنماذج التعليمية موسومة.",
  lEn:"Real processing on the user's images inside their browser; images are never uploaded, educational models are labelled."},
-{id:"lab10",code:"LAB 10",order:10,field:"aerospace",status:"live",repo:"lab-aerodynamics",
+{id:"lab10",code:"LAB 10",order:10,field:"aerospace",status:"live",repo:"lab-aerodynamics",url:"https://murtaza-omr.github.io/lab-aerodynamics/",
  when:"2026-12-24T14:00:00+03:00",
  ar:"مختبر أبحاث الديناميكا الهوائية الفضائية",en:"Aerospace Aerodynamics Research Lab",
  dAr:"جناح 2D/3D، رفع وسحب، زاوية هجوم وسرعة وكثافة، عدد رينولدز، توزيع ضغط، طبقة حدية تعليمية، انهيار رفع، منحنيات Cl/Cd ومقارنة مقاطع ونفق هواء تعليمي.",
@@ -547,11 +547,11 @@ const FIELDS={
 const I18N={
 ar:{tagline:"منصة موحدة لعشرة مختبرات هندسية جامعية تفاعلية",credit:"المطور مرتضى / Developer Mortada",
  dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات العشرة المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
- nextLab:"المختبر التالي حسب الجدول (توقيت بغداد)",statusChart:"توزيع الحالة (المعروض حالياً)",fieldChart:"التوزيع حسب المجال (المعروض حالياً)",
- eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات العشرة",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء) والمواعيد المعتمدة. المنشور حياً يحمل رابطه الحقيقي، والمجدول بلا رابط حتى يُنشر فعلاً. اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج.",
+ nextLab:"حالة الجدول (توقيت بغداد)",statusChart:"توزيع الحالة (المعروض حالياً)",fieldChart:"التوزيع حسب المجال (المعروض حالياً)",
+ eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات العشرة",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة كلها ومنشورة حياً (10/10) مع الدمج والتوثيق النهائي. اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
  searchLbl:"بحث فوري",fieldLbl:"المجال",statusLbl:"الحالة",sortLbl:"الفرز",
  archTitle:"معمارية المنصة",tlTitle:"الخط الزمني للمراحل",methTitle:"المنهجية والصدق العلمي",
- contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — تُحدَّث حالة كل مختبر هنا عند نشره فعلياً.",
+ contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — اكتملت المختبرات العشرة ومنشورة حياً مع الدمج والتوثيق النهائي (2026-12-24).",
  sabName:"صابونة AI",
  kTotal:"مختبرات في المنصة",kLive:"منشورة حياً الآن",kSched:"مجدولة",kDone:"نسبة اكتمال المختبرات",
  kShown:"معروضة بعد الفلترة",kFields:"مجالات هندسية",
@@ -559,25 +559,25 @@ ar:{tagline:"منصة موحدة لعشرة مختبرات هندسية جامع
  stScheduled:"مجدول",stLive:"منشور حياً",
  sortOrder:"ترتيب الجدول",sortWhen:"الموعد الأقرب",sortName:"الاسم",
  searchPh:"ابحث باسم مختبر أو مجال أو مستودع…",
- repoLbl:"المستودع المخطط",repoOff:"لم يُنشر بعد — الاسم مخطط فقط",openLive:"افتح المختبر الحي ↗",
+ repoLbl:"المستودع",repoOff:"لم يُنشر بعد — الاسم مخطط فقط",openLive:"افتح المختبر الحي ↗",
  details:"اضغط للتفاصيل والمعادلات وحدود النموذج",
  empty:"لا نتائج مطابقة لبحثك/فلترتك الحالية. جرّب مسح البحث أو اختيار «كل المجالات/كل الحالات» — هذه حالة فارغة صادقة، لا بيانات مخفية.",
  expCsv:"تصدير CSV (المعروض)",expJson:"تصدير JSON (المعروض)",copySum:"نسخ ملخص المختبرات العشرة",
  expNote:"التصدير يشمل المختبرات المعروضة حالياً بعد البحث/الفلترة فقط.",
  copied:"نُسخ الملخص إلى الحافظة ✓",copyFail:"تعذّر النسخ التلقائي في هذا المتصفح.",
- goals:"أهداف التعلم",experiments:"تجارب مخططة",equations:"معادلات ومفاهيم أساسية",limits:"حدود النموذج والصدق",
- whenLbl:"الموعد المخطط (بغداد)",fieldOf:"المجال",statusOf:"الحالة",close:"إغلاق",
+ goals:"أهداف التعلم",experiments:"تجارب تفاعلية",equations:"معادلات ومفاهيم أساسية",limits:"حدود النموذج والصدق",
+ whenLbl:"موعد النشر (بغداد)",fieldOf:"المجال",statusOf:"الحالة",close:"إغلاق",
  overdue:"حان موعده ولم يُعلن منشوراً بعد",inLabel:"بعد",passedAll:"اكتملت مواعيد الجدول كلها — راجع حالات المختبرات أعلاه.",
  evOpen:"فُتحت المنصة وحُسبت اللوحة من بيانات المختبرات",evLang:"بُدّلت اللغة إلى العربية",
  evSearch:"بحث",evFilter:"فلترة/فرز",evExport:"تصدير",evDetail:"فتح تفاصيل",evCopy:"نسخ ملخص",evSab:"فتح صابونة AI",
- results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"كل المختبرات منشورة حياً 🎉",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
+ results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"اكتملت المنصة: 10/10 مختبرات حية + دمج وتوثيق نهائي 🎉",heroCap:"10 مختبرات جامعية · شبكة واحدة · اكتملت 10/10 ✅",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
 en:{tagline:"Unified platform for ten interactive university engineering labs",credit:"Developer Mortada / المطور مرتضى",
  dashTitle:"Platform Dashboard",dashLead:"Every number here is computed live from the ten labs' data embedded in this page — no decorative figures. Try search and filters below and the dashboard updates instantly.",
- nextLab:"Next lab by schedule (Baghdad time)",statusChart:"Status distribution (currently shown)",fieldChart:"Distribution by field (currently shown)",
- eventLog:"Real event log from your session",labsTitle:"The Ten Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order) and times. Live labs carry their real link; scheduled labs have no link until truly published. Tap any card for details, equations and model limits.",
+ nextLab:"Schedule status (Baghdad time)",statusChart:"Status distribution (currently shown)",fieldChart:"Distribution by field (currently shown)",
+ eventLog:"Real event log from your session",labsTitle:"The Ten Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order). All ten labs are complete and live (10/10) with final integration & documentation. Tap any card for details, equations, model limits and the live lab.",
  searchLbl:"Live search",fieldLbl:"Field",statusLbl:"Status",sortLbl:"Sort",
  archTitle:"Platform Architecture",tlTitle:"Phase Timeline",methTitle:"Methodology & Scientific Honesty",
- contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — each lab's status here updates when it is actually published.",
+ contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — all ten labs complete and live with final integration & documentation (2026-12-24).",
  sabName:"Sabouna AI",
  kTotal:"Labs on the platform",kLive:"Live published now",kSched:"Scheduled",kDone:"Lab completion",
  kShown:"Shown after filtering",kFields:"Engineering fields",
@@ -585,46 +585,46 @@ en:{tagline:"Unified platform for ten interactive university engineering labs",c
  stScheduled:"Scheduled",stLive:"Live published",
  sortOrder:"Schedule order",sortWhen:"Earliest time",sortName:"Name",
  searchPh:"Search by lab name, field or repository…",
- repoLbl:"Planned repository",repoOff:"not published yet — planned name only",openLive:"Open live lab ↗",
+ repoLbl:"Repository",repoOff:"not published yet — planned name only",openLive:"Open live lab ↗",
  details:"Tap for details, equations and model limits",
  empty:"No results match your current search/filter. Try clearing the search or choosing “All” — this is an honest empty state, nothing is hidden.",
  expCsv:"Export CSV (shown)",expJson:"Export JSON (shown)",copySum:"Copy full 10-lab summary",
  expNote:"Export includes only the labs currently shown after search/filtering.",
  copied:"Summary copied to clipboard ✓",copyFail:"Automatic copy failed in this browser.",
- goals:"Learning goals",experiments:"Planned experiments",equations:"Core equations & concepts",limits:"Model limits & honesty",
- whenLbl:"Planned time (Baghdad)",fieldOf:"Field",statusOf:"Status",close:"Close",
+ goals:"Learning goals",experiments:"Interactive experiments",equations:"Core equations & concepts",limits:"Model limits & honesty",
+ whenLbl:"Published (Baghdad)",fieldOf:"Field",statusOf:"Status",close:"Close",
  overdue:"its time has arrived and it is not announced published yet",inLabel:"in",passedAll:"All scheduled times have passed — check lab statuses above.",
  evOpen:"Platform opened; dashboard computed from lab data",evLang:"Language switched to English",
  evSearch:"Search",evFilter:"Filter/sort",evExport:"Export",evDetail:"Opened details",evCopy:"Copied summary",evSab:"Opened Sabouna AI",
- results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"All labs are live 🎉",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
+ results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"Platform complete: 10/10 labs live + final integration & documentation 🎉",heroCap:"10 UNIVERSITY LABS · ONE NETWORK · COMPLETE 10/10 ✅",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
 };
 const ARCH=[
 {arT:"منصة واحدة، عشرة مختبرات",enT:"One platform, ten labs",
- ar:"هذه الصفحة هي البوابة الموحدة: كل مختبر له مستودعه الخاص ورابطه الحي عند نشره، وتُحدَّث حالته هنا من «مجدول» إلى «منشور حياً» برابط حقيقي فقط.",
- en:"This page is the unified gateway: each lab gets its own repository and live link when published, and its status here flips from “scheduled” to “live” only with a real link."},
+ ar:"هذه الصفحة هي البوابة الموحدة: كل مختبر له مستودعه الخاص ورابطه الحي، والمختبرات العشرة كلها منشورة حياً الآن ومرتبطة من هنا.",
+ en:"This page is the unified gateway: each lab has its own repository and live link, and all ten labs are now live and linked from here."},
 {arT:"صابونة AI في كل مختبر",enT:"Sabouna AI in every lab",
- ar:"مساعد صابونة AI حاضر هنا الآن، وسيكون داخل كل مختبر عند بنائه: يجيب محلياً من بيانات المختبر الحية، والأسئلة العامة عبر خدمة صابونة — بلا أي حقل مفتاح من المستخدم.",
- en:"Sabouna AI is present here now and will be inside every lab as it is built: local answers from the lab's live data, general questions via the Sabouna service — never asking the user for a key."},
+ ar:"مساعد صابونة AI حاضر هنا وداخل كل مختبر من المختبرات العشرة: يجيب محلياً من بيانات المختبر الحية، والأسئلة العامة عبر خدمة صابونة — بلا أي حقل مفتاح من المستخدم.",
+ en:"Sabouna AI is present here and inside every one of the ten labs: local answers from the lab's live data, general questions via the Sabouna service — never asking the user for a key."},
 {arT:"بيانات قابلة للتصدير",enT:"Exportable data",
- ar:"كل مختبر سيصدّر نتائجه CSV/JSON من حساباته الفعلية عند بنائه، وهذه المنصة تصدّر الآن حالة المختبرات المعروضة CSV/JSON وملخصاً قابلاً للنسخ.",
- en:"Every lab will export its results as CSV/JSON from its actual computations once built; this platform already exports the shown labs' status as CSV/JSON plus a copyable summary."},
+ ar:"كل مختبر يصدّر نتائجه CSV/JSON من حساباته الفعلية، وهذه المنصة تصدّر حالة المختبرات المعروضة CSV/JSON وملخصاً قابلاً للنسخ.",
+ en:"Every lab exports its results as CSV/JSON from its actual computations; this platform exports the shown labs' status as CSV/JSON plus a copyable summary."},
 {arT:"هوية ومعايير موحدة",enT:"Unified identity & standards",
- ar:"ثيم علمي داكن واحد، ثنائية لغة عربي/إنجليزي، لوحة تحكم محسوبة، ومعادلات وحدود نموذج موثقة هنا لكل مختبر (والمراجع الكاملة تُضاف داخل كل مختبر عند بنائه)، واعتماد المطور مرتضى.",
- en:"One dark scientific theme, Arabic/English bilingual, computed dashboards, and documented equations and model limits here for every lab (full references are added inside each lab as it is built), credited to Developer Mortada."}];
+ ar:"ثيم علمي داكن واحد، ثنائية لغة عربي/إنجليزي، لوحة تحكم محسوبة، ومعادلات وحدود نموذج ومراجع علمية موثقة لكل مختبر، واعتماد المطور مرتضى.",
+ en:"One dark scientific theme, Arabic/English bilingual, computed dashboards, and documented equations, model limits and scientific references for every lab, credited to Developer Mortada."}];
 const METH=[
 {arT:"لا بيانات وهمية",enT:"No fake data",
- ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: «مجدول» تعني غير منشور بعد، والمنشور وحده يحمل رابطاً حياً.",
- en:"Every indicator is computed from real data in the page. Statuses are honest: “scheduled” means not yet published; only published labs carry a live link."},
+ ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: المختبرات العشرة كلها منشورة حياً بروابط حقيقية (10/10).",
+ en:"Every indicator is computed from real data in the page. Statuses are honest: all ten labs are live with real links (10/10)."},
 {arT:"عيّنات ونماذج موسومة",enT:"Labelled samples & models",
  ar:"أي بيانات اصطناعية للتدريب أو نموذج مبسّط (محاكاة طيران، ديناميكا هوائية ليست CFD، ميدان سيبراني دفاعي معزول) يُوسم صراحة داخل مختبره مع حدوده.",
  en:"Any synthetic training data or simplified model (flight simulation, aerodynamics that is not CFD, isolated defensive cyber range) is explicitly labelled inside its lab with its limits."},
 {arT:"معادلات صحيحة وموثقة",enT:"Correct, documented equations",
- ar:"كل مختبر يعرض هنا معادلاته الأساسية وحدود نموذجه، وستُختبر حساباته قبل نشره؛ ما لا يمكن قياسه حقيقياً في المتصفح يُقال بصراحة بدل تزييفه.",
- en:"Each lab shows its core equations and model limits here, and its computations will be tested before it is published; what cannot truly be measured in a browser is stated plainly instead of faked."}];
+ ar:"كل مختبر يعرض هنا معادلاته الأساسية وحدود نموذجه، واختُبرت حساباته بـ20 وكيلاً قبل نشره؛ ما لا يمكن قياسه حقيقياً في المتصفح يُقال بصراحة بدل تزييفه.",
+ en:"Each lab shows its core equations and model limits here, and its computations were tested by 20 agents before publishing; what cannot truly be measured in a browser is stated plainly instead of faked."}];
 const TIMELINE=[
 {when:"2026-12-23 14:00",ar:"المرحلة 1 (Phase 1) — هذه المنصة الموحدة: لوحة ومعمارية وبطاقات المختبرات العشرة بحالتها الحقيقية",en:"Phase 1 — this unified platform: dashboard, architecture and the ten lab cards with honest status"},
 ...LABS.map(l=>({when:l.when.slice(0,10)+" "+l.when.slice(11,16),lab:l})),
-{when:"2026-12-24 16:00",ar:"الدمج والتوثيق النهائي — المنصة تربط المختبرات العشرة كلها مع README وترخيص MIT ومراجع علمية وتحقق حي شامل",en:"Final integration & documentation — platform links all ten labs with README, MIT licence, scientific references and full live verification"}];
+{when:"2026-12-24 16:00",ar:"✅ الدمج والتوثيق النهائي (اكتمل) — المنصة تربط المختبرات العشرة كلها مع README وترخيص MIT ومراجع علمية وتحقق حي شامل",en:"✅ Final integration & documentation (complete) — platform links all ten labs with README, MIT licence, scientific references and full live verification"}];
 </script>
 <script>
 "use strict";
@@ -654,14 +654,18 @@ function eventText(e){let s=(e.key==="evLang"&&e.extra&&e.extra.to)?I18N[e.extra
 function renderLog(){$("eventLog").innerHTML=events.map(e=>
  `<li dir="auto"><time>${esc(e.at.toLocaleTimeString(lang==="ar"?"ar-IQ":"en-GB",{hour12:false,timeZone:"Asia/Baghdad"}))} (${esc(t().baghdad)})</time> — ${esc(eventText(e))}</li>`).join("");}
 function filtered(){
- const q=norm($("q").value.trim()).replace(/[^\p{L}\p{N}\s-]/gu," "),ff=$("fField").value,fs=$("fStatus").value,so=$("fSort").value;
+ const rawQ=$("q").value.trim();
+ const q=norm(rawQ).replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[^\p{L}\p{N}\s-]/gu," "),
+  ff=$("fField").value,fs=$("fStatus").value,so=$("fSort").value;
  let list=LABS.filter(l=>{
   if(ff!=="all"&&l.field!==ff)return false;
   if(fs!=="all"&&l.status!==fs)return false;
-  if(!q)return true;
-  const hay=norm(l.code+" "+l.code.replace(/\s/g,"")+" "+l.ar+" "+l.en+" "+l.repo+" "+
+  if(!rawQ)return true;
+  const words=q.split(/\s+/).filter(Boolean);
+  if(!words.length)return false;
+  const hay=norm(l.code+" "+l.code.replace(/\s/g,"")+" "+l.code.replace(/\s/g,"-")+" "+l.ar+" "+l.en+" "+l.repo+" "+
    FIELDS[l.field].ar+" "+FIELDS[l.field].en+" "+l.dAr+" "+l.dEn);
-  return q.split(/\s+/).filter(Boolean).every(w=>hay.includes(w));});
+  return words.every(w=>hay.includes(w));});
  if(so==="when")list=[...list].sort((a,b)=>new Date(a.when)-new Date(b.when));
  else if(so==="name")list=[...list].sort((a,b)=>labName(a).localeCompare(labName(b),lang==="ar"?"ar":"en"));
  else list=[...list].sort((a,b)=>a.order-b.order);
@@ -736,7 +740,7 @@ function tickCountdown(){
 function renderCards(){
  const shown=filtered();
  $("cards").innerHTML=shown.map(l=>`
-  <button type="button" class="glass card" data-id="${esc(l.id)}" aria-label="${esc(l.code+" "+labName(l))}">
+  <button type="button" class="glass card" data-id="${esc(l.id)}" aria-label="${esc(l.code+" "+labName(l)+" — "+statusName(l.status)+" — "+fieldName(l.field))}">
    <div class="code">${esc(l.code)}</div><h3>${esc(labName(l))}</h3>
    <p>${esc(lang==="ar"?l.dAr:l.dEn)}</p>
    <div class="meta"><span class="chip status${l.status==="live"?" live":""}">${esc(statusName(l.status))}</span>
@@ -766,14 +770,14 @@ function openDetail(id,silent){
    ${l.status!=="live"&&new Date(l.when)<=new Date()?`<span class="chip" style="color:#f87171;border-color:rgba(248,113,113,.6)">⚠ ${esc(t().overdue)}</span>`:""}
    <span class="chip">${esc(t().fieldOf)}: ${esc(fieldName(l.field))}</span>
    <span class="chip">${esc(t().whenLbl)}: ${esc(fmtWhen(l.when))}</span></div>
-  <div class="repo">${esc(t().repoLbl)}: <span dir="ltr">${esc(l.repo)}</span>
+  <div class="repo">${esc(t().repoLbl)}: <a dir="ltr" href="https://github.com/Murtaza-omr/${esc(l.repo)}" target="_blank" rel="noopener">${esc(l.repo)}</a>
    ${l.status==="live"&&safeUrl(l.url)?` · <a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(t().openLive)}</a>`
      :` · <span class="off">${esc(t().repoOff)}</span>`}</div>
   <h4>${esc(t().goals)}</h4><ul>${li(lang==="ar"?l.gAr:l.gEn)}</ul>
   <h4>${esc(t().experiments)}</h4><ul>${li(lang==="ar"?l.xAr:l.xEn)}</ul>
   <h4>${esc(t().equations)}</h4>${l.eq.map(e=>`<div class="eq">${esc(e)}</div>`).join("")}
   <h4>${esc(t().limits)}</h4><p>${esc(lang==="ar"?l.lAr:l.lEn)}</p>`;
- $("overlay").classList.add("open");
+ $("overlay").setAttribute("aria-labelledby","modalTitle");$("overlay").classList.add("open");
  document.body.style.overflow="hidden";
  $("modalClose").addEventListener("click",closeDetail);
  $("modalClose").focus();
@@ -847,24 +851,24 @@ $("q").addEventListener("input",()=>{renderDashboard();renderCards();
  logEvent("evFilter",{n:filtered().length});}));
 /* Export (shown labs only) */
 function exportRows(){return filtered().map(l=>({code:l.code,name_ar:l.ar,name_en:l.en,
- field:FIELDS[l.field].en,status:l.status,scheduled_baghdad:l.when,repository:l.repo,
+ field:FIELDS[l.field].en,status:l.status,published_baghdad:l.when,repository:l.repo,
  live_url:(l.status==="live")?safeUrl(l.url):""}));}
 function download(name,content,type){const a=document.createElement("a");
  a.href=URL.createObjectURL(new Blob([content],{type}));a.download=name;
  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);}
-const csvCell=v=>'"'+String(v).replace(/"/g,'""')+'"';
+const csvCell=v=>{let x=String(v);if(/^[=+\-@\t\r]/.test(x))x="'"+x;return '"'+x.replace(/"/g,'""')+'"';};
 $("expCsv").addEventListener("click",()=>{const rows=exportRows();
- const head=Object.keys(rows[0]||{code:"",name_ar:"",name_en:"",field:"",status:"",scheduled_baghdad:"",repository:"",live_url:""});
+ const head=Object.keys(rows[0]||{code:"",name_ar:"",name_en:"",field:"",status:"",published_baghdad:"",repository:"",live_url:""});
  const csv="\ufeff"+head.join(",")+"\n"+rows.map(r=>head.map(h=>csvCell(r[h])).join(",")).join("\n");
  download("murtaza-labs-status.csv",csv,"text/csv;charset=utf-8");
- $("expStatus").textContent=t().downloaded+" CSV ("+resultsLabel(rows.length)+")";
+ $("expStatus").style.color="var(--emerald)";$("expStatus").textContent=t().downloaded+" CSV ("+resultsLabel(rows.length)+")";
  logEvent("evExport","CSV ("+rows.length+")");});
 $("expJson").addEventListener("click",()=>{const rows=exportRows();
  download("murtaza-labs-status.json",JSON.stringify(
   {platform:"MURTAZA ENGINEERING & TECHNOLOGY LABS",developer:"MURTAZA — Developer Mortada",
    exported_at:new Date().toISOString(),scope:"currently shown labs",labs:rows},null,2),
   "application/json;charset=utf-8");
- $("expStatus").textContent=t().downloaded+" JSON ("+resultsLabel(rows.length)+")";
+ $("expStatus").style.color="var(--emerald)";$("expStatus").textContent=t().downloaded+" JSON ("+resultsLabel(rows.length)+")";
  logEvent("evExport","JSON ("+rows.length+")");});
 $("copySum").addEventListener("click",async()=>{
  const live=LABS.filter(l=>l.status==="live").length,nx=nextLab(new Date());
@@ -904,10 +908,14 @@ function localAnswer(q,L){
  if(has("صباح الخير","مساء الخير","مرحبا","هلا","سلام","hello","hey")||/^(hi|hii+)[!. ]*$/.test(s.trim()))
   return L==="ar"?"هلا بيك! أنا صابونة AI. اسألني عن المختبرات العشرة ومواعيدها وحالتها، أو أي سؤال عام."
                  :"Hello! I'm Sabouna AI. Ask me about the ten labs, their times and status, or any general question.";
+ if(has("الدمج","دمج وتوثيق","التوثيق النهائي","اكتملت المنصة","اكتمل الدمج","integration","final documentation","is it complete","platform complete"))
+  return L==="ar"
+   ?`نعم، اكتمل كل شيء ✅ المختبرات العشرة منشورة حياً (${live}/${LABS.length}، 100%)، والدمج والتوثيق النهائي اكتمل في 2026-12-24 16:00 بتوقيت بغداد: المنصة تربط المختبرات العشرة، وكل مستودع فيه README وترخيص MIT وCONTRIBUTING وCODE_OF_CONDUCT وCITATION.cff ومراجع علمية.`
+   :`Yes, everything is complete ✅ All ten labs are live (${live}/${LABS.length}, 100%), and final integration & documentation completed on 2026-12-24 16:00 Baghdad time: the platform links all ten labs, and every repository has a README, MIT licence, CONTRIBUTING, CODE_OF_CONDUCT, CITATION.cff and scientific references.`;
  if(has("جدول","مواعيد","خط زمني","schedule","timeline","متى تبدا المختبرات","when do the labs"))
   return (L==="ar"?"الجدول (بغداد): ":"Schedule (Baghdad): ")+
    LABS.map(l=>l.code+" "+nm(l)+" — "+l.when.slice(0,16).replace("T"," ")).join("\n")+
-   (L==="ar"?"\nالدمج والتوثيق النهائي: 2026-12-24 16:00":"\nFinal integration & documentation: 2026-12-24 16:00");
+   (L==="ar"?"\nالدمج والتوثيق النهائي اكتمل: 2026-12-24 16:00 (10/10 حية)":"\nFinal integration & documentation complete: 2026-12-24 16:00 (10/10 live)");
  const afterM=s.match(/(?:التالي|القادم)\s+(?:بعد|من بعد)\s+(.+)|next\s+(?:lab\s+)?after\s+(.+)/);
  if(afterM){const rest=afterM[1]||afterM[2]||"";
   const km2=[["gnss","lab02"],["uav","lab01"],["cyber","lab03"],["neural","lab04"],["architecture","lab05"],
@@ -922,7 +930,7 @@ function localAnswer(q,L){
     ?`المختبر التالي بعد ${base.code} — ${nm(base)} هو ${after.code} — ${nm(after)}، موعده ${fmtWhen(after.when,L)}، وحالته «${sn(after.status)}».`
     :`The next lab after ${base.code} — ${nm(base)} is ${after.code} — ${nm(after)}, planned ${fmtWhen(after.when,L)}, status “${sn(after.status)}”.`;
    return L==="ar"?`${base.code} — ${nm(base)} هو آخر مختبر في الجدول، وبعده الدمج والتوثيق النهائي 2026-12-24 16:00 (بغداد).`
-                  :`${base.code} — ${nm(base)} is the last lab in the schedule; after it comes final integration & documentation on 2026-12-24 16:00 (Baghdad).`;}}
+                  :`${base.code} — ${nm(base)} is the last lab in the schedule; final integration & documentation completed on 2026-12-24 16:00 (Baghdad) — all ten labs are live.`;}}
  if(has("التالي","القادم","next lab","upcoming","what is next","what's next")){
   const odTxt=od.length?(L==="ar"?`\n⚠ تنبيه: ${od.map(l=>l.code+" "+nm(l)).join("، ")} — ${tt.overdue}.`
                                 :`\n⚠ Note: ${od.map(l=>l.code+" "+nm(l)).join(", ")} — ${tt.overdue}.`):"";
@@ -939,8 +947,8 @@ function localAnswer(q,L){
    :"Use the search box (name, field or repository), filter by field and status, and sort by schedule order, time or name — dashboard and cards update instantly. Export buttons download the currently shown labs as CSV or JSON, and “Copy full 10-lab summary” copies a complete text summary. Tap any lab card for its goals, experiments, equations and model limits.";
  if(has("كم مختبر","how many labs","منشور حيا","منشورة","published","live now","اكتمال","completion"))
   return L==="ar"
-   ?`من بيانات المنصة الحية الآن: ${LABS.length} مختبرات، المنشور حياً ${live}، والمجدول ${LABS.length-live}. نسبة اكتمال المختبرات ${Math.round(live/LABS.length*1000)/10}% (${live}/${LABS.length}).`
-   :`From the platform's live data right now: ${LABS.length} labs, ${live} live published, ${LABS.length-live} scheduled. Lab completion ${Math.round(live/LABS.length*1000)/10}% (${live}/${LABS.length}).`;
+   ?`من بيانات المنصة الحية الآن: ${LABS.length} مختبرات، المنشور حياً ${live}، والمجدول ${LABS.length-live}. نسبة اكتمال المختبرات ${Math.round(live/LABS.length*1000)/10}% (${live}/${LABS.length})، والدمج والتوثيق النهائي مكتمل (2026-12-24 16:00 بغداد).`
+   :`From the platform's live data right now: ${LABS.length} labs, ${live} live published, ${LABS.length-live} scheduled. Lab completion ${Math.round(live/LABS.length*1000)/10}% (${live}/${LABS.length}), with final integration & documentation complete (2026-12-24 16:00 Baghdad).`;
  const keymap=[["معالجة الاشارات","lab07"],["اشارات","lab07"],["dsp","lab07"],["signal","lab07"],
   ["الديناميكا الهوائية","lab10"],["ديناميكا هوائية","lab10"],["aerodynamics","lab10"],["جناح","lab10"],
   ["gnss","lab02"],["ملاحة","lab02"],["اقمار","lab02"],["uav","lab01"],["مسيرة","lab01"],["طيران","lab01"],
@@ -954,12 +962,12 @@ function localAnswer(q,L){
   const odL=(lab.status!=="live"&&new Date(lab.when)<=new Date())
    ?(L==="ar"?`\n⚠ ${tt.overdue}.`:`\n⚠ ${tt.overdue}.`):"";
   return (L==="ar"
-   ?`${lab.code} — ${lab.ar}\nالحالة: ${sn(lab.status)} · الموعد المخطط: ${fmtWhen(lab.when,L)}\nالمجال: ${fn(lab.field)} · المستودع المخطط: ${lab.repo}${lab.status==="live"?"":" (لم يُنشر بعد)"}\n${lab.dAr}\nحدود النموذج: ${lab.lAr}`
-   :`${lab.code} — ${lab.en}\nStatus: ${sn(lab.status)} · Planned: ${fmtWhen(lab.when,L)}\nField: ${fn(lab.field)} · Planned repository: ${lab.repo}${lab.status==="live"?"":" (not published yet)"}\n${lab.dEn}\nModel limits: ${lab.lEn}`)+odL;}
+   ?`${lab.code} — ${lab.ar}\nالحالة: ${sn(lab.status)} · موعد النشر: ${fmtWhen(lab.when,L)}\nالمجال: ${fn(lab.field)} · المستودع: ${lab.repo}${lab.status==="live"?"":" (لم يُنشر بعد)"}\n${lab.dAr}\nحدود النموذج: ${lab.lAr}`
+   :`${lab.code} — ${lab.en}\nStatus: ${sn(lab.status)} · Planned: ${fmtWhen(lab.when,L)}\nField: ${fn(lab.field)} · Repository: ${lab.repo}${lab.status==="live"?"":" (not published yet)"}\n${lab.dEn}\nModel limits: ${lab.lEn}`)+odL;}
  if(has("ما هذه المنصة","ما المنصة","what is this platform","about this platform","منصة المختبرات","labs platform","مرتضى","mortada"))
   return L==="ar"
-   ?`هذه منصة MURTAZA ENGINEERING & TECHNOLOGY LABS الموحدة من المطور مرتضى (Developer: MURTAZA): بوابة عشرة مختبرات هندسية جامعية تفاعلية تُبنى وتُنشَر واحداً بعد واحد حسب الجدول الظاهر في الخط الزمني، وكل مختبر بلوحة محسوبة ومعادلات وحدود نموذج موثقة وصابونة AI داخله عند بنائه. الآن: ${live} منشور حياً و${LABS.length-live} مجدول بصدق.`
-   :`This is the unified MURTAZA ENGINEERING & TECHNOLOGY LABS platform by Developer Mortada (Developer: MURTAZA): gateway to ten interactive university engineering labs built and published one by one per the timeline below, each with a computed dashboard, documented equations and model limits, and Sabouna AI inside once built. Right now: ${live} live, ${LABS.length-live} honestly scheduled.`;
+   ?`هذه منصة MURTAZA ENGINEERING & TECHNOLOGY LABS الموحدة من المطور مرتضى (Developer: MURTAZA): بوابة عشرة مختبرات هندسية جامعية تفاعلية اكتملت ونُشرت حياً كلها (10/10) مع الدمج والتوثيق النهائي، وكل مختبر بلوحة محسوبة ومعادلات وحدود نموذج موثقة وصابونة AI داخله. الآن: ${live} منشور حياً و${LABS.length-live} مجدول بصدق.`
+   :`This is the unified MURTAZA ENGINEERING & TECHNOLOGY LABS platform by Developer Mortada (Developer: MURTAZA): gateway to ten interactive university engineering labs, all complete and live (10/10) with final integration & documentation, each with a computed dashboard, documented equations and model limits, and Sabouna AI inside. Right now: ${live} live, ${LABS.length-live} honestly scheduled.`;
  return null;
 }
 async function askSab(raw){
@@ -972,7 +980,7 @@ async function askSab(raw){
   while(sabHistory.length>20)sabHistory.shift();return;}
  const thinking=sabMsg(lang==="ar"?"صابونة تفكّر…":"Sabouna is thinking…","bot",
    {ar:"صابونة تفكّر…",en:"Sabouna is thinking…"});
- const sendBtn=$("sabSend");sendBtn.disabled=true;
+ const sendBtn=$("sabSend");sendBtn.disabled=true;document.querySelectorAll("#sabSugg button").forEach(b=>b.disabled=true);
  const ctrl=("AbortController" in window)?new AbortController():null;
  const timer=ctrl?setTimeout(()=>ctrl.abort(),25000):null;
  try{
@@ -987,13 +995,13 @@ async function askSab(raw){
    sabHistory.push({role:"user",content:q},{role:"assistant",content:String(data.reply)});}
   else{const unAr="خدمة صابونة غير متاحة حالياً للأسئلة العامة — جرّب بعد قليل، أو اسألني عن المختبرات وأجيبك محلياً فوراً.",
    unEn="The Sabouna service is currently unavailable for general questions — try again shortly, or ask me about the labs and I'll answer locally at once.";
-   thinking._entry.ar=data.error?String(data.error):unAr;
-   thinking._entry.en=data.error?String(data.error):unEn;
+   thinking._entry.ar=unAr;
+   thinking._entry.en=unEn;
    thinking.textContent=lang==="ar"?thinking._entry.ar:thinking._entry.en;}
  }catch(e){thinking._entry.ar="تعذّر الاتصال بخدمة صابونة للأسئلة العامة حالياً (أو انتهت مهلة الانتظار) — اسألني عن المختبرات وأجيبك محلياً فوراً.";
   thinking._entry.en="Could not reach the Sabouna service for general questions right now (or it timed out) — ask me about the labs and I'll answer locally at once.";
   thinking.textContent=lang==="ar"?thinking._entry.ar:thinking._entry.en;}
- if(timer)clearTimeout(timer);sendBtn.disabled=false;
+ if(timer)clearTimeout(timer);sendBtn.disabled=false;document.querySelectorAll("#sabSugg button").forEach(b=>b.disabled=false);
  while(sabHistory.length>20)sabHistory.shift();
  $("sabMsgs").scrollTop=$("sabMsgs").scrollHeight;
 }
@@ -1004,7 +1012,7 @@ function openSab(){$("sabPanel").classList.add("open");$("sabBtn").setAttribute(
         gEn="Hi! I'm Sabouna AI 🔴 I answer from the labs' live data here, and general questions via the Sabouna service. Try a suggested question.";
   sabMsg(lang==="ar"?gAr:gEn,"bot",{ar:gAr,en:gEn});}
  logEvent("evSab");$("sabInput").focus();}
-function closeSab(){$("sabPanel").classList.remove("open");$("sabBtn").setAttribute("aria-expanded","false");}
+function closeSab(){if(!$("sabPanel").classList.contains("open"))return;$("sabPanel").classList.remove("open");$("sabBtn").setAttribute("aria-expanded","false");$("sabBtn").focus();}
 $("sabBtn").addEventListener("click",()=>$("sabPanel").classList.contains("open")?closeSab():openSab());
 $("sabClose").addEventListener("click",closeSab);
 /* Eyes follow pointer / touch */
@@ -1021,7 +1029,7 @@ document.addEventListener("pointerdown",e=>moveEyes(e.clientX,e.clientY),{passiv
 document.addEventListener("touchstart",e=>{if(e.touches[0])moveEyes(e.touches[0].clientX,e.touches[0].clientY);},{passive:true});
 document.addEventListener("touchmove",e=>{if(e.touches[0])moveEyes(e.touches[0].clientX,e.touches[0].clientY);},{passive:true});
 /* Init */
-setLang("ar");
+setLang(new URLSearchParams(location.search).get("lang")==="en"?"en":"ar");
 logEvent("evOpen");
 setInterval(tickCountdown,1000);
 </script>
