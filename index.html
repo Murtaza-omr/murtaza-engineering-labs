@@ -315,7 +315,7 @@ svg.ico,h2 .ic{filter:drop-shadow(0 0 8px rgba(56,189,248,.8))}
   </div>
   <button class="langbtn" id="langBtn" type="button" aria-label="Switch language / تبديل اللغة">English</button>
 </header>
-<div class="mz-scene" id="mzScene" aria-hidden="true"><div class="mz-cap" data-i18n="heroCap">23 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 23/23 ✅</div></div>
+<div class="mz-scene" id="mzScene" aria-hidden="true"><div class="mz-cap" data-i18n="heroCap">24 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 24/24 ✅</div></div>
 
 <nav class="nav" id="mainNav" aria-label="Sections"></nav>
 <section aria-labelledby="dashH" id="sec-dash">
@@ -674,7 +674,18 @@ xAr:["استيراد إشارة CSV وكشف قمم وتردد مهيمن DFT","
 xEn:["Biosignal CSV import, peak detection and DFT dominant frequency","Charts per module and a 14-indicator dashboard","CSV/JSON export with documented validity"],
 eq:["vn = √(4kTR·ENBW) , ENBW = (π/2)B","MAP ≈ DBP + (SBP−DBP)/3 , R = 8µL/(πr⁴)"],
 lAr:"نماذج تعليمية موسومة: SpO2 معايرة تجريبية وQTc من متوسط RR وغاز سنخي مبسط وRC أسي مقطوع — لا تشخيص ولا قياس سريري، وحدود موثقة داخل المختبر.",
-lEn:"Labelled educational models: empirical SpO2 calibration, QTc from mean RR, simplified alveolar gas and truncated-exponential RC — no diagnosis or clinical measurement, with documented limits inside the lab."}
+lEn:"Labelled educational models: empirical SpO2 calibration, QTc from mean RR, simplified alveolar gas and truncated-exponential RC — no diagnosis or clinical measurement, with documented limits inside the lab."},{id:"lab24",code:"LAB 24",order:24,field:"nuclear",status:"live",repo:"lab-nuclear-radiation",url:"https://murtaza-omr.github.io/lab-nuclear-radiation/",
+when:"2026-12-26T00:00:00+03:00",
+ar:"مختبر الهندسة النووية والإشعاع",en:"Nuclear Engineering & Radiation Lab",
+dAr:"اضمحلال إشعاعي وسلاسل باتمان، تدريع وتوهين بتراكم مبسط موسوم، حركية نقطة إنهور تعليمية بمجموعة متأخرة واحدة، انتشار نيوتروني أحادي المجموعة وk_eff، جرعة وحماية ALARA، إحصاء عدّ بواسون وحد كوري، وملاءمة بيانات اضمحلال CSV.",
+dEn:"Radioactive decay and Bateman chains, shielding and attenuation with labelled simplified buildup, educational one-group inhour point kinetics, one-group neutron diffusion and k_eff, dose and ALARA protection, Poisson counting statistics with Currie limits, and decay-data CSV fitting.",
+gAr:["باتمان وذروة البنت","تدريع HVL/TVL وسمك مطلوب","إنهور وk_eff وجرعة ALARA"],
+gEn:["Bateman daughter peak","Shielding HVL/TVL and required thickness","Inhour period, k_eff and ALARA dose"],
+xAr:["استيراد CSV اضمحلال وملاءمة نصف عمر","رسوم لكل وحدة ولوحة 14 مؤشراً","تصدير CSV/JSON بصلاحية موثقة"],
+xEn:["Decay CSV import and half-life fitting","Charts per module and a 14-indicator dashboard","CSV/JSON export with documented validity"],
+eq:["A(t) = A0·e^(−λt) , λ = ln2/T½","k_eff = k∞/(1+L²Bg²) , I = I0·B·e^(−μx)"],
+lAr:"نماذج تعليمية موسومة: تراكم مبسط وحركية نقطة وانتشار أحادي المجموعة وثوابت غاما تقريبية — لا تصميم مفاعل ولا تقييم سلامة إشعاعية معتمد، وحدود موثقة داخل المختبر.",
+lEn:"Labelled educational models: simplified buildup, point kinetics, one-group diffusion and approximate gamma constants — not reactor design or certified radiation-safety assessment, with documented limits inside the lab."}
 ];
 const FIELDS={
  biomedical:{ar:"هندسة طبية حيوية",en:"Biomedical Engineering"},
@@ -697,16 +708,17 @@ const FIELDS={
  geotech:{ar:"هندسة جيوتقنية وأساسات",en:"Geotechnical & Foundation Engineering"},
  telecom:{ar:"اتصالات وهوائيات",en:"Telecommunications & Antennas"},
  environmental:{ar:"هندسة بيئية ومياه",en:"Environmental & Water Engineering"},
- optics:{ar:"هندسة بصرية وفوتونيات",en:"Optical Engineering & Photonics"}
+ optics:{ar:"هندسة بصرية وفوتونيات",en:"Optical Engineering & Photonics"},
+ nuclear:{ar:"هندسة نووية وإشعاع",en:"Nuclear Engineering & Radiation"}
 };
 const I18N={
 ar:{tagline:"منصة موحدة لثلاثة وعشرين مختبراً هندسية جامعية تفاعلية",credit:"المطور مرتضى / Developer Mortada",
  dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات الاثنين والعشرين المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
  nextLab:"حالة الجدول (توقيت بغداد)",statusChart:"توزيع الحالة (المعروض حالياً)",fieldChart:"التوزيع حسب المجال (المعروض حالياً)",
- eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات الثلاثة والعشرون",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة الأولى مع الدمج والتوثيق، ثم أُضيف LAB 11 وLAB 12 وLAB 13 وLAB 14 وLAB 15 وLAB 16 وLAB 17 وLAB 18 وLAB 19 وLAB 20 وLAB 21 وLAB 22 وLAB 23 — الكل منشور حياً (23/23). اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
+ eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات الأربعة والعشرون",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة الأولى مع الدمج والتوثيق، ثم أُضيف LAB 11 وLAB 12 وLAB 13 وLAB 14 وLAB 15 وLAB 16 وLAB 17 وLAB 18 وLAB 19 وLAB 20 وLAB 21 وLAB 22 وLAB 23 وLAB 24 — الكل منشور حياً (24/24). اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
  searchLbl:"بحث فوري",fieldLbl:"المجال",statusLbl:"الحالة",sortLbl:"الفرز",
  archTitle:"معمارية المنصة",tlTitle:"الخط الزمني للمراحل",methTitle:"المنهجية والصدق العلمي",
- contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — ثلاثة وعشرين مختبراً منشوراً حياً (23/23) مع الدمج والتوثيق النهائي (2026-12-24).",
+ contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — أربعة وعشرين مختبراً منشوراً حياً (24/24) مع الدمج والتوثيق النهائي (2026-12-24).",
  sabName:"صابونة AI",
  kTotal:"مختبرات في المنصة",kLive:"منشورة حياً الآن",kSched:"مجدولة",kDone:"نسبة اكتمال المختبرات",
  kShown:"معروضة بعد الفلترة",kFields:"مجالات هندسية",
@@ -725,14 +737,14 @@ ar:{tagline:"منصة موحدة لثلاثة وعشرين مختبراً هند
  overdue:"حان موعده ولم يُعلن منشوراً بعد",inLabel:"بعد",passedAll:"اكتملت مواعيد الجدول كلها — راجع حالات المختبرات أعلاه.",
  evOpen:"فُتحت المنصة وحُسبت اللوحة من بيانات المختبرات",evLang:"بُدّلت اللغة إلى العربية",
  evSearch:"بحث",evFilter:"فلترة/فرز",evExport:"تصدير",evDetail:"فتح تفاصيل",evCopy:"نسخ ملخص",evSab:"فتح صابونة AI",
- results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"المنصة حية: 23/23 مختبراً + دمج وتوثيق نهائي 🎉",heroCap:"23 مختبراً جامعياً · شبكة واحدة · الكل حي 23/23 ✅",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
+ results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"المنصة حية: 24/24 مختبراً + دمج وتوثيق نهائي 🎉",heroCap:"24 مختبراً جامعياً · شبكة واحدة · الكل حي 24/24 ✅",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
 en:{tagline:"Unified platform for twenty-three interactive university engineering labs",credit:"Developer Mortada / المطور مرتضى",
  dashTitle:"Platform Dashboard",dashLead:"Every number here is computed live from the twenty-three labs' data embedded in this page — no decorative figures. Try search and filters below and the dashboard updates instantly.",
  nextLab:"Schedule status (Baghdad time)",statusChart:"Status distribution (currently shown)",fieldChart:"Distribution by field (currently shown)",
- eventLog:"Real event log from your session",labsTitle:"The Twenty-Three Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order). The first ten labs completed with final integration & documentation, then LAB 11, LAB 12, LAB 13, LAB 14, LAB 15, LAB 16, LAB 17, LAB 18, LAB 19, LAB 20, LAB 21, LAB 22 and LAB 23 were added — all live (23/23). Tap any card for details, equations, model limits and the live lab.",
+ eventLog:"Real event log from your session",labsTitle:"The Twenty-Four Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order). The first ten labs completed with final integration & documentation, then LAB 11, LAB 12, LAB 13, LAB 14, LAB 15, LAB 16, LAB 17, LAB 18, LAB 19, LAB 20, LAB 21, LAB 22, LAB 23 and LAB 24 were added — all live (24/24). Tap any card for details, equations, model limits and the live lab.",
  searchLbl:"Live search",fieldLbl:"Field",statusLbl:"Status",sortLbl:"Sort",
  archTitle:"Platform Architecture",tlTitle:"Phase Timeline",methTitle:"Methodology & Scientific Honesty",
- contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — twenty-three labs live (23/23) with final integration & documentation (2026-12-24).",
+ contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — twenty-four labs live (24/24) with final integration & documentation (2026-12-24).",
  sabName:"Sabouna AI",
  kTotal:"Labs on the platform",kLive:"Live published now",kSched:"Scheduled",kDone:"Lab completion",
  kShown:"Shown after filtering",kFields:"Engineering fields",
@@ -751,11 +763,11 @@ en:{tagline:"Unified platform for twenty-three interactive university engineerin
  overdue:"its time has arrived and it is not announced published yet",inLabel:"in",passedAll:"All scheduled times have passed — check lab statuses above.",
  evOpen:"Platform opened; dashboard computed from lab data",evLang:"Language switched to English",
  evSearch:"Search",evFilter:"Filter/sort",evExport:"Export",evDetail:"Opened details",evCopy:"Copied summary",evSab:"Opened Sabouna AI",
- results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"Platform live: 23/23 labs + final integration & documentation 🎉",heroCap:"23 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 23/23 ✅",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
+ results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"Platform live: 24/24 labs + final integration & documentation 🎉",heroCap:"24 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 24/24 ✅",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
 };
 const ARCH=[
 {arT:"منصة واحدة، ثلاثة وعشرون مختبراً",enT:"One platform, twenty-three labs",
- ar:"هذه الصفحة هي البوابة الموحدة: كل مختبر له مستودعه الخاص ورابطه الحي، والمختبرات الثلاثة والعشرون كلها منشورة حياً الآن ومرتبطة من هنا.",
+ ar:"هذه الصفحة هي البوابة الموحدة: كل مختبر له مستودعه الخاص ورابطه الحي، والمختبرات الأربعة والعشرون كلها منشورة حياً الآن ومرتبطة من هنا.",
  en:"This page is the unified gateway: each lab has its own repository and live link, and all twenty-three labs are now live and linked from here."},
 {arT:"صابونة AI في كل مختبر",enT:"Sabouna AI in every lab",
  ar:"مساعد صابونة AI حاضر هنا وداخل كل مختبر من المختبرات الاثنين والعشرين: يجيب محلياً من بيانات المختبر الحية، والأسئلة العامة عبر خدمة صابونة — بلا أي حقل مفتاح من المستخدم.",
@@ -768,8 +780,8 @@ const ARCH=[
  en:"One dark scientific theme, Arabic/English bilingual, computed dashboards, and documented equations, model limits and scientific references for every lab, credited to Developer Mortada."}];
 const METH=[
 {arT:"لا بيانات وهمية",enT:"No fake data",
- ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: المختبرات الثلاثة والعشرون كلها منشورة حياً بروابط حقيقية (23/23).",
- en:"Every indicator is computed from real data in the page. Statuses are honest: all twenty-three labs are live with real links (23/23)."},
+ ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: المختبرات الأربعة والعشرون كلها منشورة حياً بروابط حقيقية (24/24).",
+ en:"Every indicator is computed from real data in the page. Statuses are honest: all twenty-four labs are live with real links (24/24)."},
 {arT:"عيّنات ونماذج موسومة",enT:"Labelled samples & models",
  ar:"أي بيانات اصطناعية للتدريب أو نموذج مبسّط (محاكاة طيران، ديناميكا هوائية ليست CFD، ميدان سيبراني دفاعي معزول) يُوسم صراحة داخل مختبره مع حدوده.",
  en:"Any synthetic training data or simplified model (flight simulation, aerodynamics that is not CFD, isolated defensive cyber range) is explicitly labelled inside its lab with its limits."},
