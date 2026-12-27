@@ -315,7 +315,7 @@ svg.ico,h2 .ic{filter:drop-shadow(0 0 8px rgba(56,189,248,.8))}
   </div>
   <button class="langbtn" id="langBtn" type="button" aria-label="Switch language / تبديل اللغة">English</button>
 </header>
-<div class="mz-scene" id="mzScene" aria-hidden="true"><div class="mz-cap" data-i18n="heroCap">41 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 41/41 ✅</div></div>
+<div class="mz-scene" id="mzScene" aria-hidden="true"><div class="mz-cap" data-i18n="heroCap">42 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 42/42 ✅</div></div>
 
 <nav class="nav" id="mainNav" aria-label="Sections"></nav>
 <section aria-labelledby="dashH" id="sec-dash">
@@ -885,9 +885,21 @@ xAr:["مضخة TDH وطاقة وشمسية مبسّطة موسومة","صرف Ho
 xEn:["Pump TDH, energy and labelled simplified solar","Labelled simplified Hooghoudt drainage and Ky yield","Strict weather CSV and 18-indicator dashboard"],
 eq:["ET0=[0.408Δ(Rn−G)+γ·900/(T+273)·u2(es−ea)]/[Δ+γ(1+0.34u2)] (FAO-56)","TAW=1000(θFC−θWP)Zr , LR=ECw/(5ECe−ECw) , 1−Ya/Ym=Ky(1−ETa/ETm)"],
 lAr:"نماذج تعليمية مبسّطة/تجريبية موسومة بحدود موثقة داخل المختبر — تعليمي فقط ليس تصميم ري/صرف/مضخة نهائياً ولا جدولة ميدانية ولا مطابقة كود.",
-lEn:"Labelled simplified/empirical educational models with documented limits inside the lab — educational only, not final irrigation/drainage/pump design, field scheduling, or code compliance."}
+lEn:"Labelled simplified/empirical educational models with documented limits inside the lab — educational only, not final irrigation/drainage/pump design, field scheduling, or code compliance."},{id:"lab42",code:"LAB 42",order:42,field:"fire",status:"live",repo:"lab-fire-protection-life-safety",url:"https://murtaza-omr.github.io/lab-fire-protection-life-safety/",
+when:"2026-12-27T22:00:00+03:00",
+ar:"مختبر هندسة الحماية من الحريق وسلامة الأرواح",en:"Fire Protection & Life Safety Engineering Lab",
+dAr:"مختبر جامعي تفاعلي: نمو حريق t² بأصناف α وطاقة تحليلية وكتلة وقود، اشتعال شامل Thomas/McCaffrey وحرارة طبقة MQH مبسّطة موسومة، عمود دخان Heskestad بفرع zl وعادم طبقة وتكامل نزول امتلاء وتهوية طبيعية، كشف حراري RTI بتكامل عددي تحت نفث Alpert مبسّط موسوم وبطارية إنذار، رشاشات K-factor وHazen–Williams ونقطة مضخة مبسّطة موسومة وخزان، إخلاء RSET مقابل ASET بتدفق SFPE مبسّط موسوم، مصفوفة طفايات A/B/C/D/K تعليمية، وCSV صارم، لوحة 18 مؤشراً وتصدير CSV/JSON، ثنائي اللغة وحدود موثقة، تعليمي فقط ليس تصميم حماية نهائياً ولا بديل NFPA/مهندس مرخّص.",
+dEn:"Interactive university lab: t-squared fire growth with standard alpha classes, analytic energy and fuel mass, Thomas/McCaffrey flashover and labelled simplified MQH upper-layer temperature, Heskestad smoke plume with zl branch, layer exhaust, descent-integral filling and natural venting, RTI heat detection by numerical integration under a labelled simplified Alpert ceiling jet plus alarm battery, sprinkler K-factor and Hazen-Williams hydraulics with labelled simplified pump duty and tank, egress RSET vs ASET with labelled simplified SFPE flow, educational A/B/C/D/K extinguisher matrix, and strict CSV, an 18-indicator dashboard and CSV/JSON export, bilingual with documented limits — educational only, not a final fire-protection design nor an NFPA/licensed-engineer substitute.",
+gAr:["نمو t² واشتعال شامل Thomas/MQH","دخان Heskestad وعادم طبقة وتهوية","كشف RTI وبطارية إنذار"],
+gEn:["t-squared growth and Thomas/MQH flashover","Heskestad smoke, layer exhaust and venting","RTI detection and alarm battery"],
+xAr:["رشاشات K-factor وHazen–Williams ومضخة وخزان","إخلاء RSET مقابل ASET وطفايات A/B/C/D/K","CSV صارم ولوحة 18 مؤشراً"],
+xEn:["Sprinkler K-factor, Hazen-Williams, pump and tank","Egress RSET vs ASET and A/B/C/D/K extinguishers","Strict CSV and 18-indicator dashboard"],
+eq:["Q=α·t² , Q_fo=7.8At+378Av√Hv (Thomas) , ΔT=6.85[Q²/(Av√Hv·hk·At)]^(1/3) (MQH)","m_p=0.071Qc^(1/3)z^(5/3)+0.0018Qc (Heskestad) , Q=K√P , RSET vs ASET"],
+lAr:"نماذج تعليمية مبسّطة موسومة بحدود موثقة داخل المختبر — تعليمي فقط ليس تصميم حماية حريق نهائياً ولا مطابقة كود NFPA ولا بديل مهندس مرخّص.",
+lEn:"Labelled simplified educational models with documented limits inside the lab — educational only, not a final fire-protection design, NFPA code compliance, or a licensed-engineer substitute."}
 ];
 const FIELDS={
+ fire:{ar:"هندسة الحماية من الحريق وسلامة الأرواح",en:"Fire Protection & Life Safety Engineering"},
  agriculture:{ar:"هندسة زراعية وري",en:"Agricultural & Irrigation Engineering"},
  biomedical:{ar:"هندسة طبية حيوية",en:"Biomedical Engineering"},
  electrical:{ar:"هندسة كهربائية وقدرة",en:"Electrical & Power Engineering"},
@@ -930,10 +942,10 @@ const I18N={
 ar:{tagline:"منصة موحدة لواحد وأربعين مختبراً هندسية جامعية تفاعلية",credit:"المطور مرتضى / Developer Mortada",
  dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات الواحد والأربعين المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
  nextLab:"حالة الجدول (توقيت بغداد)",statusChart:"توزيع الحالة (المعروض حالياً)",fieldChart:"التوزيع حسب المجال (المعروض حالياً)",
- eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات الواحد والأربعون",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة الأولى مع الدمج والتوثيق، ثم أُضيف LAB 11 وLAB 12 وLAB 13 وLAB 14 وLAB 15 وLAB 16 وLAB 17 وLAB 18 وLAB 19 وLAB 20 وLAB 21 وLAB 22 وLAB 23 وLAB 24 وLAB 25 وLAB 26 وLAB 27 وLAB 28 وLAB 29 وLAB 30 وLAB 31 وLAB 32 وLAB 33 وLAB 34 وLAB 35 وLAB 36 وLAB 37 وLAB 38 وLAB 39 وLAB 40 وLAB 41 — الكل منشور حياً (41/41). اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
+ eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات الاثنان والأربعون",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة الأولى مع الدمج والتوثيق، ثم أُضيف LAB 11 وLAB 12 وLAB 13 وLAB 14 وLAB 15 وLAB 16 وLAB 17 وLAB 18 وLAB 19 وLAB 20 وLAB 21 وLAB 22 وLAB 23 وLAB 24 وLAB 25 وLAB 26 وLAB 27 وLAB 28 وLAB 29 وLAB 30 وLAB 31 وLAB 32 وLAB 33 وLAB 34 وLAB 35 وLAB 36 وLAB 37 وLAB 38 وLAB 39 وLAB 40 وLAB 41 وLAB 42 — الكل منشور حياً (42/42). اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
  searchLbl:"بحث فوري",fieldLbl:"المجال",statusLbl:"الحالة",sortLbl:"الفرز",
  archTitle:"معمارية المنصة",tlTitle:"الخط الزمني للمراحل",methTitle:"المنهجية والصدق العلمي",
- contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — واحداً وأربعين مختبراً منشوراً حياً (41/41) مع الدمج والتوثيق النهائي (2026-12-24).",
+ contact:"تواصل",footNote:"منصة MURTAZA ENGINEERING & TECHNOLOGY LABS — اثنين وأربعين مختبراً منشوراً حياً (42/42) مع الدمج والتوثيق النهائي (2026-12-24).",
  sabName:"صابونة AI",
  kTotal:"مختبرات في المنصة",kLive:"منشورة حياً الآن",kSched:"مجدولة",kDone:"نسبة اكتمال المختبرات",
  kShown:"معروضة بعد الفلترة",kFields:"مجالات هندسية",
@@ -952,14 +964,14 @@ ar:{tagline:"منصة موحدة لواحد وأربعين مختبراً هند
  overdue:"حان موعده ولم يُعلن منشوراً بعد",inLabel:"بعد",passedAll:"اكتملت مواعيد الجدول كلها — راجع حالات المختبرات أعلاه.",
  evOpen:"فُتحت المنصة وحُسبت اللوحة من بيانات المختبرات",evLang:"بُدّلت اللغة إلى العربية",
  evSearch:"بحث",evFilter:"فلترة/فرز",evExport:"تصدير",evDetail:"فتح تفاصيل",evCopy:"نسخ ملخص",evSab:"فتح صابونة AI",
- results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"المنصة حية: 41/41 مختبراً + دمج وتوثيق نهائي 🎉",heroCap:"41 مختبراً جامعياً · شبكة واحدة · الكل حي 41/41 ✅",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
+ results:"نتائج معروضة",result1:"نتيجة واحدة معروضة",baghdad:"بغداد",askMe:"صابونة AI · اسألني",downloaded:"نُزّل الملف ✓",integration:"الدمج والتوثيق النهائي",allLive:"المنصة حية: 42/42 مختبراً + دمج وتوثيق نهائي 🎉",heroCap:"42 مختبراً جامعياً · شبكة واحدة · الكل حي 42/42 ✅",navDash:"اللوحة",navLabs:"المختبرات",navArch:"المعمارية",navTl:"الخط الزمني",navMeth:"المنهجية"},
 en:{tagline:"Unified platform for forty-one interactive university engineering labs",credit:"Developer Mortada / المطور مرتضى",
  dashTitle:"Platform Dashboard",dashLead:"Every number here is computed live from the forty-one labs' data embedded in this page — no decorative figures. Try search and filters below and the dashboard updates instantly.",
  nextLab:"Schedule status (Baghdad time)",statusChart:"Status distribution (currently shown)",fieldChart:"Distribution by field (currently shown)",
- eventLog:"Real event log from your session",labsTitle:"The Forty-One Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order). The first ten labs completed with final integration & documentation, then LAB 11, LAB 12, LAB 13, LAB 14, LAB 15, LAB 16, LAB 17, LAB 18, LAB 19, LAB 20, LAB 21, LAB 22, LAB 23, LAB 24, LAB 25, LAB 26, LAB 27, LAB 28, LAB 29, LAB 30, LAB 31, LAB 32, LAB 33, LAB 34, LAB 35, LAB 36, LAB 37, LAB 38, LAB 39 LAB 40 and LAB 41 were added — all live (41/41). Tap any card for details, equations, model limits and the live lab.",
+ eventLog:"Real event log from your session",labsTitle:"The Forty-Two Labs",labsLead:"In the approved build order (starting with LAB 02 GNSS, then LAB 01 UAV — numbering is categorical, not build order). The first ten labs completed with final integration & documentation, then LAB 11, LAB 12, LAB 13, LAB 14, LAB 15, LAB 16, LAB 17, LAB 18, LAB 19, LAB 20, LAB 21, LAB 22, LAB 23, LAB 24, LAB 25, LAB 26, LAB 27, LAB 28, LAB 29, LAB 30, LAB 31, LAB 32, LAB 33, LAB 34, LAB 35, LAB 36, LAB 37, LAB 38, LAB 39 LAB 40, LAB 41 and LAB 42 were added — all live (42/42). Tap any card for details, equations, model limits and the live lab.",
  searchLbl:"Live search",fieldLbl:"Field",statusLbl:"Status",sortLbl:"Sort",
  archTitle:"Platform Architecture",tlTitle:"Phase Timeline",methTitle:"Methodology & Scientific Honesty",
- contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — forty-one labs live (41/41) with final integration & documentation (2026-12-24).",
+ contact:"Contact",footNote:"MURTAZA ENGINEERING & TECHNOLOGY LABS — forty-two labs live (42/42) with final integration & documentation (2026-12-24).",
  sabName:"Sabouna AI",
  kTotal:"Labs on the platform",kLive:"Live published now",kSched:"Scheduled",kDone:"Lab completion",
  kShown:"Shown after filtering",kFields:"Engineering fields",
@@ -978,7 +990,7 @@ en:{tagline:"Unified platform for forty-one interactive university engineering l
  overdue:"its time has arrived and it is not announced published yet",inLabel:"in",passedAll:"All scheduled times have passed — check lab statuses above.",
  evOpen:"Platform opened; dashboard computed from lab data",evLang:"Language switched to English",
  evSearch:"Search",evFilter:"Filter/sort",evExport:"Export",evDetail:"Opened details",evCopy:"Copied summary",evSab:"Opened Sabouna AI",
- results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"Platform live: 41/41 labs + final integration & documentation 🎉",heroCap:"41 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 41/41 ✅",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
+ results:"results shown",result1:"1 result shown",baghdad:"Baghdad",askMe:"Sabouna AI · Ask me",downloaded:"File downloaded ✓",integration:"Final integration & documentation",allLive:"Platform live: 42/42 labs + final integration & documentation 🎉",heroCap:"41 UNIVERSITY LABS · ONE NETWORK · ALL LIVE 41/41 ✅",navDash:"Dashboard",navLabs:"Labs",navArch:"Architecture",navTl:"Timeline",navMeth:"Methodology"}
 };
 const ARCH=[
 {arT:"منصة واحدة، واحد وأربعون مختبراً",enT:"One platform, forty-one labs",
@@ -995,8 +1007,8 @@ const ARCH=[
  en:"One dark scientific theme, Arabic/English bilingual, computed dashboards, and documented equations, model limits and scientific references for every lab, credited to Developer Mortada."}];
 const METH=[
 {arT:"لا بيانات وهمية",enT:"No fake data",
- ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: المختبرات الواحد والأربعون كلها منشورة حياً بروابط حقيقية (41/41).",
- en:"Every indicator is computed from real data in the page. Statuses are honest: all forty-one labs are live with real links (41/41)."},
+ ar:"كل مؤشر محسوب من بيانات فعلية داخل الصفحة. الحالات صادقة: المختبرات الاثنان والأربعون كلها منشورة حياً بروابط حقيقية (42/42).",
+ en:"Every indicator is computed from real data in the page. Statuses are honest: all forty-two labs are live with real links (42/42)."},
 {arT:"عيّنات ونماذج موسومة",enT:"Labelled samples & models",
  ar:"أي بيانات اصطناعية للتدريب أو نموذج مبسّط (محاكاة طيران، ديناميكا هوائية ليست CFD، ميدان سيبراني دفاعي معزول) يُوسم صراحة داخل مختبره مع حدوده.",
  en:"Any synthetic training data or simplified model (flight simulation, aerodynamics that is not CFD, isolated defensive cyber range) is explicitly labelled inside its lab with its limits."},
