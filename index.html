@@ -1653,5 +1653,61 @@ document.addEventListener("visibilitychange",function(){running=!document.hidden
 <!-- MZ-SERVICES-2026-12-23 FCM: button appears only when firebase-config.js is filled -->
 <script src="firebase-config.js"></script>
 <script src="notifications.js"></script>
+<!-- MZ-ANIM-PACK v1: Motion + Liquid Glass + NumberFlow-style + dnd-kit-style + React Bits/Magic UI effects + bezier-easing (Mortada 2026-12-31) -->
+<script src="https://cdn.jsdelivr.net/npm/bezier-easing@2.1.0/dist/bezier-easing.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.11.17/dist/motion.js" defer></script>
+<style>
+:root{--mz-overshoot:cubic-bezier(.34,1.56,.64,1);--mz-out:cubic-bezier(.22,1,.36,1)}
+.mz-aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;opacity:.5;background:radial-gradient(40% 32% at 18% 12%,rgba(45,212,191,.28),transparent 70%),radial-gradient(36% 30% at 84% 18%,rgba(99,102,241,.26),transparent 70%),radial-gradient(42% 36% at 55% 92%,rgba(236,72,153,.18),transparent 70%);filter:blur(30px) saturate(1.3);animation:mzAurora 16s ease-in-out infinite alternate}
+@keyframes mzAurora{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(2%,2%,0) scale(1.08)}}
+/* Liquid Glass (Safari-safe fallback: backdrop blur + specular edge) */
+.card,.glass,.panel,.chip,.bottombar,header,.hbar{backdrop-filter:blur(14px) saturate(1.6);-webkit-backdrop-filter:blur(14px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(255,255,255,.08),0 10px 30px rgba(0,0,0,.18)}
+.card{transition:transform .45s var(--mz-overshoot),box-shadow .45s var(--mz-out)}
+.card:hover{transform:translateY(-3px) scale(1.012)}
+button,.hbtn,.bigBtn,.abtn{transition:transform .35s var(--mz-overshoot),filter .3s var(--mz-out)}
+button:active,.hbtn:active,.bigBtn:active{transform:scale(.94)}
+.mz-pop{animation:mzPop .5s var(--mz-overshoot)}
+@keyframes mzPop{0%{transform:scale(1)}40%{transform:scale(1.22)}100%{transform:scale(1)}}
+.mz-shimmer{position:relative;overflow:hidden}
+.mz-shimmer::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);animation:mzShimmer 3.2s var(--mz-out) infinite;pointer-events:none}
+@keyframes mzShimmer{60%,100%{transform:translateX(120%)}}
+.mz-handle{cursor:grab;touch-action:none;opacity:.55;padding:6px 8px;font-size:16px;user-select:none;-webkit-user-select:none}
+.mz-dragging{opacity:.75;transform:scale(1.03) rotate(.6deg);z-index:5;position:relative}
+@media (prefers-reduced-motion:reduce){.mz-aurora,.mz-shimmer::after{animation:none}.card,button{transition:none}}
+</style>
+<script>
+(function(){if(window.__mzPack)return;window.__mzPack=1;
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function ready(fn){document.readyState!=='loading'?fn():addEventListener('DOMContentLoaded',fn)}
+ready(function(){
+ var aur=document.createElement('div');aur.className='mz-aurora';aur.setAttribute('aria-hidden','true');document.body.prepend(aur);
+ // Motion spring reveal (fallback WAAPI + bezier curve)
+ function reveal(els){els.forEach(function(el,i){if(el.__mzSeen||reduced)return;el.__mzSeen=1;
+   if(window.Motion&&Motion.animate){Motion.animate(el,{opacity:[0,1],transform:['translateY(16px) scale(.98)','translateY(0) scale(1)']},{duration:.55,delay:i*.05,easing:[.34,1.56,.64,1]})}
+   else if(el.animate){el.animate([{opacity:0,transform:'translateY(16px) scale(.98)'},{opacity:1,transform:'none'}],{duration:550,delay:i*50,easing:'cubic-bezier(.34,1.56,.64,1)',fill:'backwards'})}})}
+ var sel='.card,.glass.panel,.hero,.kpi,.stat';
+ reveal([].slice.call(document.querySelectorAll(sel)).slice(0,24));
+ new MutationObserver(function(){reveal([].slice.call(document.querySelectorAll('#list .card,#grid .card,#cards .card')).slice(0,24))}).observe(document.body,{childList:true,subtree:true});
+ // NumberFlow-style pop on score/combo/count changes
+ ['count','score','combo','comboV','beacons','best','bestV'].forEach(function(id){var el=document.getElementById(id);if(!el)return;
+  new MutationObserver(function(){el.classList.remove('mz-pop');void el.offsetWidth;el.classList.add('mz-pop')}).observe(el,{childList:true,characterData:true,subtree:true})});
+ // Magic UI shimmer on primary play/install buttons
+ document.querySelectorAll('.bigBtn,button').forEach(function(b){if(/العب|ابدأ|Play|Start|تثبيت/.test(b.textContent||''))b.classList.add('mz-shimmer')});
+ // dnd-kit-style sortable studio cards (pointer drag via handle, persisted)
+ var list=document.getElementById('list');
+ if(list){var KEY='mz-card-order';
+  function decorate(){list.querySelectorAll('.card').forEach(function(c){if(c.querySelector('.mz-handle'))return;
+    var h=document.createElement('span');h.className='mz-handle';h.textContent='⠿';h.title='اسحب للترتيب';c.appendChild(h);
+    h.addEventListener('pointerdown',function(ev){ev.preventDefault();c.classList.add('mz-dragging');h.setPointerCapture(ev.pointerId);
+      function move(e){var after=[].slice.call(list.querySelectorAll('.card:not(.mz-dragging)')).find(function(x){var r=x.getBoundingClientRect();return e.clientY<r.top+r.height/2});
+        after?list.insertBefore(c,after):list.appendChild(c)}
+      function up(){c.classList.remove('mz-dragging');h.removeEventListener('pointermove',move);h.removeEventListener('pointerup',up);
+        try{localStorage.setItem(KEY,JSON.stringify([].slice.call(list.querySelectorAll('.card .gname')).map(function(n){return n.textContent})))}catch(e){}}
+      h.addEventListener('pointermove',move);h.addEventListener('pointerup',up)})})}
+  decorate();new MutationObserver(decorate).observe(list,{childList:true});
+ }
+});})();
+</script>
+<!-- /MZ-ANIM-PACK -->
 </body>
 </html>
