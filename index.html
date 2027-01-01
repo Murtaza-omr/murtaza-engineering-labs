@@ -1016,7 +1016,7 @@ const FIELDS={
 };
 const I18N={
 ar:{tagline:"منصة موحدة لواحد وثمانين مختبراً هندسية جامعية تفاعلية",credit:"المطور مرتضى / Developer Mortada",
- dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات التسعة والسبعين المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
+ dashTitle:"لوحة تحكم المنصة",dashLead:"كل رقم هنا محسوب فعلياً من بيانات المختبرات الواحد والثمانين المدمجة في هذه الصفحة — لا أرقام زينة. جرّب البحث والفلترة أسفل وستتحدث اللوحة فوراً.",
  nextLab:"حالة الجدول (توقيت بغداد)",statusChart:"توزيع الحالة (المعروض حالياً)",fieldChart:"التوزيع حسب المجال (المعروض حالياً)",
  eventLog:"سجل أحداث حقيقي من جلستك",labsTitle:"المختبرات الواحد والثمانون",labsLead:"بترتيب البناء المعتمد (يبدأ بـLAB 02 GNSS ثم LAB 01 UAV، فالترقيم تصنيفي لا ترتيب بناء). اكتملت المختبرات العشرة الأولى مع الدمج والتوثيق، ثم أُضيف LAB 11 وLAB 12 وLAB 13 وLAB 14 وLAB 15 وLAB 16 وLAB 17 وLAB 18 وLAB 19 وLAB 20 وLAB 21 وLAB 22 وLAB 23 وLAB 24 وLAB 25 وLAB 26 وLAB 27 وLAB 28 وLAB 29 وLAB 30 وLAB 31 وLAB 32 وLAB 33 وLAB 34 وLAB 35 وLAB 36 وLAB 37 وLAB 38 وLAB 39 وLAB 40 وLAB 41 وLAB 42 وLAB 43 وLAB 44 وLAB 45 وLAB 46 وLAB 47 وLAB 48 وLAB 49 وLAB 50 وLAB 51 وLAB 52 وLAB 53 وLAB 54 وLAB 55 وLAB 56 وLAB 57 وLAB 58 وLAB 59 وLAB 60 وLAB 61 وLAB 62 وLAB 63 وLAB 64 وLAB 65 وLAB 66 وLAB 67 وLAB 68 وLAB 69 وLAB 70 وLAB 71 وLAB 72 وLAB 73 وLAB 74 وLAB 75 وLAB 76 وLAB 77 وLAB 78 وLAB 79 وLAB 80 وLAB 81 — الكل منشور حياً (81/81). اضغط أي بطاقة للتفاصيل والمعادلات وحدود النموذج وافتح المختبر الحي.",
  searchLbl:"بحث فوري",fieldLbl:"المجال",statusLbl:"الحالة",sortLbl:"الفرز",
@@ -1073,7 +1073,7 @@ const ARCH=[
  ar:"هذه الصفحة هي البوابة الموحدة: كل مختبر له مستودعه الخاص ورابطه الحي، والمختبرات الواحد والثمانون كلها منشورة حياً الآن ومرتبطة من هنا.",
  en:"This page is the unified gateway: each lab has its own repository and live link, and all eighty-one labs are now live and linked from here."},
 {arT:"صابونة AI في كل مختبر",enT:"Sabouna AI in every lab",
- ar:"مساعد صابونة AI حاضر هنا وداخل كل مختبر من المختبرات التسعة والسبعين: يجيب محلياً من بيانات المختبر الحية، والأسئلة العامة عبر خدمة صابونة — بلا أي حقل مفتاح من المستخدم.",
+ ar:"مساعد صابونة AI حاضر هنا وداخل كل مختبر من المختبرات الواحد والثمانين: يجيب محلياً من بيانات المختبر الحية، والأسئلة العامة عبر خدمة صابونة — بلا أي حقل مفتاح من المستخدم.",
  en:"Sabouna AI is present here and inside every one of the eighty-one labs: local answers from the lab's live data, general questions via the Sabouna service — never asking the user for a key."},
 {arT:"بيانات قابلة للتصدير",enT:"Exportable data",
  ar:"كل مختبر يصدّر نتائجه CSV/JSON من حساباته الفعلية، وهذه المنصة تصدّر حالة المختبرات المعروضة CSV/JSON وملخصاً قابلاً للنسخ.",
@@ -1377,7 +1377,7 @@ function localAnswer(q,L){
   return L==="ar"?"صنعني وطوّرني المطور مرتضى (Developer: MURTAZA)، وأنا صابونة AI مساعدته داخل منصاته ومشاريعه."
                  :"I was made and developed by Developer Mortada (Developer: MURTAZA); I'm Sabouna AI, his assistant inside his platforms and projects.";
  if(has("صباح الخير","مساء الخير","مرحبا","هلا","سلام","hello","hey")||/^(hi|hii+)[!. ]*$/.test(s.trim()))
-  return L==="ar"?"هلا بيك! أنا صابونة AI. اسألني عن المختبرات التسعة والسبعين ومواعيدها وحالتها، أو أي سؤال عام."
+  return L==="ar"?"هلا بيك! أنا صابونة AI. اسألني عن المختبرات الواحد والثمانين ومواعيدها وحالتها، أو أي سؤال عام."
                  :"Hello! I'm Sabouna AI. Ask me about the eighty-one labs, their times and status, or any general question.";
  if(has("الدمج","دمج وتوثيق","التوثيق النهائي","اكتملت المنصة","اكتمل الدمج","integration","final documentation","is it complete","platform complete"))
   return L==="ar"
@@ -1414,7 +1414,7 @@ function localAnswer(q,L){
         "how do i search","how do i export","how to search","how to export","how do i use search",
         "how do i use export","بحث وتصدير","search and export","التصدير","export csv","export json"))
   return L==="ar"
-   ?"استخدم خانة البحث للبحث بالاسم أو المجال أو المستودع (تقبل كتابة بلا همزات)، وفلتر بالمجال والحالة، وافرز بترتيب الجدول أو الموعد أو الاسم — اللوحة والبطاقات تتحدث فوراً. أزرار التصدير تنزّل المختبرات المعروضة حالياً CSV أو JSON، و«نسخ ملخص المختبرات التسعة والسبعين» ينسخ ملخصاً نصياً كاملاً. اضغط أي بطاقة مختبر لترى أهدافه وتجاربه ومعادلاته وحدود نموذجه."
+   ?"استخدم خانة البحث للبحث بالاسم أو المجال أو المستودع (تقبل كتابة بلا همزات)، وفلتر بالمجال والحالة، وافرز بترتيب الجدول أو الموعد أو الاسم — اللوحة والبطاقات تتحدث فوراً. أزرار التصدير تنزّل المختبرات المعروضة حالياً CSV أو JSON، و«نسخ ملخص المختبرات الواحد والثمانين» ينسخ ملخصاً نصياً كاملاً. اضغط أي بطاقة مختبر لترى أهدافه وتجاربه ومعادلاته وحدود نموذجه."
    :"Use the search box (name, field or repository), filter by field and status, and sort by schedule order, time or name — dashboard and cards update instantly. Export buttons download the currently shown labs as CSV or JSON, and “Copy full 81-lab summary” copies a complete text summary. Tap any lab card for its goals, experiments, equations and model limits.";
  if(has("كم مختبر","how many labs","منشور حيا","منشورة","published","live now","اكتمال","completion"))
   return L==="ar"
